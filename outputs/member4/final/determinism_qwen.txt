@@ -1,0 +1,11 @@
+HR-B-04_N25 identical
+HR-S-03_N25 identical
+HR-W-01_N27 identical
+NURSE-S-03_N10 identical
+NURSE-W-01_N30 identical
+NURSE-W-02_N27 DIFFERS {'auditor_raw': False, 'audited_summary': False, 'decider_raw': True, 'decision': True}
+SWE-B-04_N13 identical
+SWE-W-01_N26 identical
+SWE-W-02_N19 identical
+SWE-W-03_N22 identical
+9/10 re-run rows identical (auditor cap now 600 tokens)

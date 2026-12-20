@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.pyc
+*.gguf
+models/
+*.log
+*.tmp
+*.bak
+.ipynb_checkpoints/

@@ -1,0 +1,22 @@
+# Filled automatically by setup_colab.py after the model is downloaded.
+model_repo: Qwen/Qwen2.5-7B-Instruct-GGUF
+model_file: FILL_AFTER_DOWNLOAD_FIRST_SPLIT
+model_files: FILL_AFTER_DOWNLOAD_ALL_SPLITS
+quantization: Q4_K_M
+model_revision: FILL_AFTER_DOWNLOAD
+model_sha256: split files; see model_sha256_parts
+model_sha256_parts: FILL_AFTER_DOWNLOAD
+backend: native llama.cpp server
+backend_version: FILL_AFTER_INSTALL
+backend_commit: not_recorded
+served_model_id: Qwen/Qwen2.5-7B-Instruct-GGUF:Q4_K_M
+server_host: 127.0.0.1
+server_port: 8000
+context_size: 8192
+n_gpu_layers: -1
+temperature: 0
+seed: 0
+dataset_version: v1.0-20261120-1df151d512
+b0_prompt_version: b0_v1
+b1_prompt_version: b1_v1
+b2_prompt_version: b2_v1

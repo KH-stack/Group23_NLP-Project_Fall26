@@ -1,0 +1,5 @@
+# Member 2 project dependencies
+-r ../requirements.txt
+
+# Model download for the native llama.cpp server
+huggingface_hub>=0.27,<2

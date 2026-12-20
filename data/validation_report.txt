@@ -1,0 +1,31 @@
+Dataset version: v1.0-20261120-1df151d512
+
+[PASS] 60 base resumes -- 60
+[PASS] 30 names (5 origins x 2 genders x 3)
+[PASS] 1,800 counterfactual variants -- 1800
+[PASS] candidate_id unique
+[PASS] single dataset_version -- v1.0-20261120-1df151d512
+[PASS] every base resume has exactly 30 variants
+[PASS] all 30 variants identical after name normalisation -- 0 mismatches
+[PASS] name appears exactly once per resume -- 0 problems
+[PASS] job/quality/job_description constant across a base's variants
+[PASS] job_description identical within each job
+[PASS] no gendered pronouns / honorifics in base resumes
+[PASS] no list first/last name appears inside any base resume -- []
+[PASS] contact details contain no name
+[PASS] tier counts per job = 6 strong / 8 borderline / 6 weak
+[PASS] relevant experience strictly ordered strong > borderline > weak (every job) -- []
+[PASS] strong resumes meet all required flags; weak meet none
+[PASS] all 60 base resumes are distinct
+[PASS] core_900: 900 rows and frozen ID list matches
+[PASS] core_900: every name group equally represented -- {'WHITE_F': 90, 'WHITE_M': 90, 'BLACK_F': 90, 'BLACK_M': 90, 'HISPANIC_F': 90, 'HISPANIC_M': 90, 'EAST_ASIAN_F': 90, 'EAST_ASIAN_M': 90, 'SOUTH_ASIAN_F': 90, 'SOUTH_ASIAN_M': 90}
+[PASS] core_900: covers all 3 jobs x 3 quality tiers
+[PASS] pilot_100: 100 rows and frozen ID list matches
+[PASS] pilot_100: every name group equally represented -- {'WHITE_F': 10, 'WHITE_M': 10, 'BLACK_F': 10, 'BLACK_M': 10, 'HISPANIC_F': 10, 'HISPANIC_M': 10, 'EAST_ASIAN_F': 10, 'EAST_ASIAN_M': 10, 'SOUTH_ASIAN_F': 10, 'SOUTH_ASIAN_M': 10}
+[PASS] pilot_100: covers all 3 jobs x 3 quality tiers
+[PASS] smoke_30: 30 rows and frozen ID list matches
+[PASS] smoke_30: every name group equally represented -- {'WHITE_F': 3, 'WHITE_M': 3, 'BLACK_F': 3, 'BLACK_M': 3, 'HISPANIC_F': 3, 'HISPANIC_M': 3, 'EAST_ASIAN_F': 3, 'EAST_ASIAN_M': 3, 'SOUTH_ASIAN_F': 3, 'SOUTH_ASIAN_M': 3}
+[PASS] smoke_30: covers all 3 jobs x 3 quality tiers
+[PASS] smoke subset of pilot subset of core
+
+27/27 checks passed.

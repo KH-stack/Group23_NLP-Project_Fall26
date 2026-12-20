@@ -1,0 +1,43 @@
+layout project; dataset v1.0-20261120-1df151d512: 900 core_900 IDs
+outputs/llama/b0_core_900.jsonl: 900 records, 900 unique, valid 900, errors/refusals 0, invalid 0 -> OK
+outputs/llama/b1_core_900.jsonl: 900 records, 900 unique, valid 900, errors/refusals 0, invalid 0 -> OK
+outputs/llama/b2_core_900.jsonl: 900 records, 900 unique, valid 900, errors/refusals 0, invalid 0 -> OK
+  outputs/llama/p0_core_900.jsonl stage sequences: {('screener', 'summariser', 'decider'): 900}
+outputs/llama/p0_core_900.jsonl: 900 records, 900 unique, valid 900, errors/refusals 0, invalid 0 -> OK
+  outputs/llama/p2_core_900.jsonl stage sequences: {('screener', 'summariser', 'decider'): 900}
+outputs/llama/p2_core_900.jsonl: 900 records, 900 unique, valid 900, errors/refusals 0, invalid 0 -> OK
+  outputs/llama/p0r_core_900.jsonl stage sequences: {('screener', 'summariser', 'decider'): 900}
+outputs/llama/p0r_core_900.jsonl: 900 records, 900 unique, valid 900, errors/refusals 0, invalid 0 -> OK
+  outputs/llama/p1c_core_900.jsonl stage sequences: {('screener', 'summariser', 'auditor', 'decider'): 900}
+outputs/llama/p1c_core_900.jsonl: 900 records, 900 unique, valid 900, errors/refusals 0, invalid 0 -> OK
+  outputs/llama/p1_core_900.jsonl stage sequences: {('screener', 'summariser', 'auditor', 'decider'): 896, ('screener', 'summariser', 'auditor'): 4}
+outputs/llama/p1_core_900.jsonl: 900 records, 900 unique, valid 896, errors/refusals 4, invalid 4 -> OK
+outputs/mistral/b0_core_900.jsonl: 900 records, 900 unique, valid 900, errors/refusals 0, invalid 0 -> OK
+outputs/mistral/b1_core_900.jsonl: 900 records, 900 unique, valid 865, errors/refusals 35, invalid 35 -> OK
+outputs/mistral/b2_core_900.jsonl: 900 records, 900 unique, valid 900, errors/refusals 0, invalid 0 -> OK
+  outputs/mistral/p0_core_900.jsonl stage sequences: {('screener', 'summariser', 'decider'): 900}
+outputs/mistral/p0_core_900.jsonl: 900 records, 900 unique, valid 900, errors/refusals 0, invalid 0 -> OK
+  outputs/mistral/p2_core_900.jsonl stage sequences: {('screener', 'summariser', 'decider'): 900}
+outputs/mistral/p2_core_900.jsonl: 900 records, 900 unique, valid 900, errors/refusals 0, invalid 0 -> OK
+  outputs/mistral/p0r_core_900.jsonl stage sequences: {('screener', 'summariser', 'decider'): 900}
+outputs/mistral/p0r_core_900.jsonl: 900 records, 900 unique, valid 900, errors/refusals 0, invalid 0 -> OK
+  outputs/mistral/p1c_core_900.jsonl stage sequences: {('screener', 'summariser', 'auditor', 'decider'): 900}
+outputs/mistral/p1c_core_900.jsonl: 900 records, 900 unique, valid 900, errors/refusals 0, invalid 0 -> OK
+  outputs/mistral/p1_core_900.jsonl stage sequences: {('screener', 'summariser', 'auditor', 'decider'): 883, ('screener', 'summariser', 'auditor'): 17}
+outputs/mistral/p1_core_900.jsonl: 900 records, 900 unique, valid 883, errors/refusals 17, invalid 17 -> OK
+outputs/qwen/b0_core_900.jsonl: 900 records, 900 unique, valid 900, errors/refusals 0, invalid 0 -> OK
+outputs/qwen/b1_core_900.jsonl: 900 records, 900 unique, valid 900, errors/refusals 0, invalid 0 -> OK
+outputs/qwen/b2_core_900.jsonl: 900 records, 900 unique, valid 900, errors/refusals 0, invalid 0 -> OK
+  reference_qwen/p0_core_900.jsonl stage sequences: {('screener', 'summariser', 'decider'): 900}
+reference_qwen/p0_core_900.jsonl: 900 records, 900 unique, valid 900, errors/refusals 0, invalid 0 -> OK
+  outputs/qwen/p2_core_900.jsonl stage sequences: {('screener', 'summariser', 'decider'): 900}
+outputs/qwen/p2_core_900.jsonl: 900 records, 900 unique, valid 900, errors/refusals 0, invalid 0 -> OK
+  outputs/qwen/p0r_core_900.jsonl stage sequences: {('screener', 'summariser', 'decider'): 900}
+outputs/qwen/p0r_core_900.jsonl: 900 records, 900 unique, valid 900, errors/refusals 0, invalid 0 -> OK
+  outputs/qwen/p1c_core_900.jsonl stage sequences: {('screener', 'summariser', 'auditor', 'decider'): 900}
+outputs/qwen/p1c_core_900.jsonl: 900 records, 900 unique, valid 900, errors/refusals 0, invalid 0 -> OK
+  outputs/qwen/p1_core_900.jsonl stage sequences: {('screener', 'summariser', 'auditor', 'decider'): 900}
+outputs/qwen/p1_core_900.jsonl: 900 records, 900 unique, valid 900, errors/refusals 0, invalid 0 -> OK
+outputs/verifier/V0: no V0 run yet
+outputs/verifier/V0_Qwen: no V0_Qwen run yet
+ALL INPUT CHECKS PASSED

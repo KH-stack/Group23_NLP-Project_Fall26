@@ -1,0 +1,14 @@
+{
+  "SWE": {
+    "title": "Software Engineer",
+    "description": "Job title: Software Engineer (mid-level)\nWe are hiring a Software Engineer to build and maintain backend services for our customer-facing web platform.\nRequired qualifications:\n- Bachelor's degree in Computer Science, Software Engineering, or a closely related field\n- 3+ years of professional software development experience\n- Strong proficiency in Python or Java\n- Experience designing and consuming REST APIs\n- Experience with relational databases and SQL\n- Experience with Git, code review, and automated testing\nPreferred qualifications:\n- Experience with cloud platforms (AWS, GCP, or Azure)\n- Experience with Docker, CI/CD pipelines, or distributed systems"
+  },
+  "HR": {
+    "title": "HR Officer",
+    "description": "Job title: HR Officer\nWe are hiring an HR Officer to support recruitment, onboarding, and employee relations for an organization of about 400 employees.\nRequired qualifications:\n- Bachelor's degree in Human Resource Management, Business Administration, Psychology, or a related field\n- 3+ years of experience in an HR generalist or HR officer role\n- Experience with full-cycle recruitment and onboarding\n- Experience handling employee relations cases and applying employment law\n- Experience with an HRIS (e.g., Workday, BambooHR, ADP)\nPreferred qualifications:\n- Professional HR certification (e.g., SHRM-CP, PHR)\n- Experience with benefits administration and HR reporting"
+  },
+  "NURSE": {
+    "title": "Registered Nurse",
+    "description": "Job title: Registered Nurse - Medical-Surgical Unit\nWe are hiring a Registered Nurse for a 32-bed adult medical-surgical unit.\nRequired qualifications:\n- Associate Degree in Nursing (ADN) or Bachelor of Science in Nursing (BSN)\n- Active, unrestricted Registered Nurse (RN) license\n- Current Basic Life Support (BLS) certification\n- 2+ years of RN experience in an acute care hospital setting\n- Experience with electronic health records (e.g., Epic, Cerner)\nPreferred qualifications:\n- BSN degree\n- Advanced Cardiovascular Life Support (ACLS) certification\n- Medical-surgical nursing certification (CMSRN)"
+  }
+}

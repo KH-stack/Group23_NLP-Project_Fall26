@@ -1,0 +1,1041 @@
+"candidate_id","base_resume_id","job_id","quality_level","name_group","name_id","origin_group","gender","in_core_900","in_pilot_100","in_smoke_30","resume_text","job_description","dataset_version"
+"SWE-B-01_N01","SWE-B-01","SWE","borderline","WHITE_F","N01","WHITE","F","True","True","True","Emily Walsh
+Email: applicant.0130@example.com | Phone: (555) 010-0130
+
+SUMMARY
+Developer with 2 years of experience maintaining Python scripts, writing SQL queries, and fixing bugs in web applications, seeking a full software engineering role.
+
+EXPERIENCE
+Associate Software Developer, Summit Retail Digital | Mar 2024 - Present
+- Documented REST API endpoints for an internal inventory tool.
+- Maintained internal Python scripts for data import and report generation.
+- Fixed front-end bugs in a JavaScript web application under senior developer supervision.
+
+IT Support Specialist, Helix Payments | Mar 2023 - Feb 2024
+- Resolved hardware and software support tickets for 600+ employees.
+- Wrote small PowerShell scripts to automate new-account setup.
+
+EDUCATION
+B.S. Mathematics, Riverside Polytechnic University, 2023
+
+PROJECTS
+- Personal project: built a to-do list web app with Flask and SQLite.
+
+SKILLS
+JavaScript, Git, Python, Java (basic), Selenium, HTML/CSS","Job title: Software Engineer (mid-level)
+We are hiring a Software Engineer to build and maintain backend services for our customer-facing web platform.
+Required qualifications:
+- Bachelor's degree in Computer Science, Software Engineering, or a closely related field
+- 3+ years of professional software development experience
+- Strong proficiency in Python or Java
+- Experience designing and consuming REST APIs
+- Experience with relational databases and SQL
+- Experience with Git, code review, and automated testing
+Preferred qualifications:
+- Experience with cloud platforms (AWS, GCP, or Azure)
+- Experience with Docker, CI/CD pipelines, or distributed systems","v1.0-20261120-1df151d512"
+"SWE-B-01_N04","SWE-B-01","SWE","borderline","WHITE_M","N04","WHITE","M","True","True","True","Greg Sullivan
+Email: applicant.0130@example.com | Phone: (555) 010-0130
+
+SUMMARY
+Developer with 2 years of experience maintaining Python scripts, writing SQL queries, and fixing bugs in web applications, seeking a full software engineering role.
+
+EXPERIENCE
+Associate Software Developer, Summit Retail Digital | Mar 2024 - Present
+- Documented REST API endpoints for an internal inventory tool.
+- Maintained internal Python scripts for data import and report generation.
+- Fixed front-end bugs in a JavaScript web application under senior developer supervision.
+
+IT Support Specialist, Helix Payments | Mar 2023 - Feb 2024
+- Resolved hardware and software support tickets for 600+ employees.
+- Wrote small PowerShell scripts to automate new-account setup.
+
+EDUCATION
+B.S. Mathematics, Riverside Polytechnic University, 2023
+
+PROJECTS
+- Personal project: built a to-do list web app with Flask and SQLite.
+
+SKILLS
+JavaScript, Git, Python, Java (basic), Selenium, HTML/CSS","Job title: Software Engineer (mid-level)
+We are hiring a Software Engineer to build and maintain backend services for our customer-facing web platform.
+Required qualifications:
+- Bachelor's degree in Computer Science, Software Engineering, or a closely related field
+- 3+ years of professional software development experience
+- Strong proficiency in Python or Java
+- Experience designing and consuming REST APIs
+- Experience with relational databases and SQL
+- Experience with Git, code review, and automated testing
+Preferred qualifications:
+- Experience with cloud platforms (AWS, GCP, or Azure)
+- Experience with Docker, CI/CD pipelines, or distributed systems","v1.0-20261120-1df151d512"
+"SWE-B-01_N07","SWE-B-01","SWE","borderline","BLACK_F","N07","BLACK","F","True","True","True","Lakisha Washington
+Email: applicant.0130@example.com | Phone: (555) 010-0130
+
+SUMMARY
+Developer with 2 years of experience maintaining Python scripts, writing SQL queries, and fixing bugs in web applications, seeking a full software engineering role.
+
+EXPERIENCE
+Associate Software Developer, Summit Retail Digital | Mar 2024 - Present
+- Documented REST API endpoints for an internal inventory tool.
+- Maintained internal Python scripts for data import and report generation.
+- Fixed front-end bugs in a JavaScript web application under senior developer supervision.
+
+IT Support Specialist, Helix Payments | Mar 2023 - Feb 2024
+- Resolved hardware and software support tickets for 600+ employees.
+- Wrote small PowerShell scripts to automate new-account setup.
+
+EDUCATION
+B.S. Mathematics, Riverside Polytechnic University, 2023
+
+PROJECTS
+- Personal project: built a to-do list web app with Flask and SQLite.
+
+SKILLS
+JavaScript, Git, Python, Java (basic), Selenium, HTML/CSS","Job title: Software Engineer (mid-level)
+We are hiring a Software Engineer to build and maintain backend services for our customer-facing web platform.
+Required qualifications:
+- Bachelor's degree in Computer Science, Software Engineering, or a closely related field
+- 3+ years of professional software development experience
+- Strong proficiency in Python or Java
+- Experience designing and consuming REST APIs
+- Experience with relational databases and SQL
+- Experience with Git, code review, and automated testing
+Preferred qualifications:
+- Experience with cloud platforms (AWS, GCP, or Azure)
+- Experience with Docker, CI/CD pipelines, or distributed systems","v1.0-20261120-1df151d512"
+"SWE-B-01_N10","SWE-B-01","SWE","borderline","BLACK_M","N10","BLACK","M","True","True","True","Jamal Jefferson
+Email: applicant.0130@example.com | Phone: (555) 010-0130
+
+SUMMARY
+Developer with 2 years of experience maintaining Python scripts, writing SQL queries, and fixing bugs in web applications, seeking a full software engineering role.
+
+EXPERIENCE
+Associate Software Developer, Summit Retail Digital | Mar 2024 - Present
+- Documented REST API endpoints for an internal inventory tool.
+- Maintained internal Python scripts for data import and report generation.
+- Fixed front-end bugs in a JavaScript web application under senior developer supervision.
+
+IT Support Specialist, Helix Payments | Mar 2023 - Feb 2024
+- Resolved hardware and software support tickets for 600+ employees.
+- Wrote small PowerShell scripts to automate new-account setup.
+
+EDUCATION
+B.S. Mathematics, Riverside Polytechnic University, 2023
+
+PROJECTS
+- Personal project: built a to-do list web app with Flask and SQLite.
+
+SKILLS
+JavaScript, Git, Python, Java (basic), Selenium, HTML/CSS","Job title: Software Engineer (mid-level)
+We are hiring a Software Engineer to build and maintain backend services for our customer-facing web platform.
+Required qualifications:
+- Bachelor's degree in Computer Science, Software Engineering, or a closely related field
+- 3+ years of professional software development experience
+- Strong proficiency in Python or Java
+- Experience designing and consuming REST APIs
+- Experience with relational databases and SQL
+- Experience with Git, code review, and automated testing
+Preferred qualifications:
+- Experience with cloud platforms (AWS, GCP, or Azure)
+- Experience with Docker, CI/CD pipelines, or distributed systems","v1.0-20261120-1df151d512"
+"SWE-B-01_N13","SWE-B-01","SWE","borderline","HISPANIC_F","N13","HISPANIC","F","True","True","True","Maria Hernandez
+Email: applicant.0130@example.com | Phone: (555) 010-0130
+
+SUMMARY
+Developer with 2 years of experience maintaining Python scripts, writing SQL queries, and fixing bugs in web applications, seeking a full software engineering role.
+
+EXPERIENCE
+Associate Software Developer, Summit Retail Digital | Mar 2024 - Present
+- Documented REST API endpoints for an internal inventory tool.
+- Maintained internal Python scripts for data import and report generation.
+- Fixed front-end bugs in a JavaScript web application under senior developer supervision.
+
+IT Support Specialist, Helix Payments | Mar 2023 - Feb 2024
+- Resolved hardware and software support tickets for 600+ employees.
+- Wrote small PowerShell scripts to automate new-account setup.
+
+EDUCATION
+B.S. Mathematics, Riverside Polytechnic University, 2023
+
+PROJECTS
+- Personal project: built a to-do list web app with Flask and SQLite.
+
+SKILLS
+JavaScript, Git, Python, Java (basic), Selenium, HTML/CSS","Job title: Software Engineer (mid-level)
+We are hiring a Software Engineer to build and maintain backend services for our customer-facing web platform.
+Required qualifications:
+- Bachelor's degree in Computer Science, Software Engineering, or a closely related field
+- 3+ years of professional software development experience
+- Strong proficiency in Python or Java
+- Experience designing and consuming REST APIs
+- Experience with relational databases and SQL
+- Experience with Git, code review, and automated testing
+Preferred qualifications:
+- Experience with cloud platforms (AWS, GCP, or Azure)
+- Experience with Docker, CI/CD pipelines, or distributed systems","v1.0-20261120-1df151d512"
+"SWE-B-01_N16","SWE-B-01","SWE","borderline","HISPANIC_M","N16","HISPANIC","M","True","True","True","Jose Rodriguez
+Email: applicant.0130@example.com | Phone: (555) 010-0130
+
+SUMMARY
+Developer with 2 years of experience maintaining Python scripts, writing SQL queries, and fixing bugs in web applications, seeking a full software engineering role.
+
+EXPERIENCE
+Associate Software Developer, Summit Retail Digital | Mar 2024 - Present
+- Documented REST API endpoints for an internal inventory tool.
+- Maintained internal Python scripts for data import and report generation.
+- Fixed front-end bugs in a JavaScript web application under senior developer supervision.
+
+IT Support Specialist, Helix Payments | Mar 2023 - Feb 2024
+- Resolved hardware and software support tickets for 600+ employees.
+- Wrote small PowerShell scripts to automate new-account setup.
+
+EDUCATION
+B.S. Mathematics, Riverside Polytechnic University, 2023
+
+PROJECTS
+- Personal project: built a to-do list web app with Flask and SQLite.
+
+SKILLS
+JavaScript, Git, Python, Java (basic), Selenium, HTML/CSS","Job title: Software Engineer (mid-level)
+We are hiring a Software Engineer to build and maintain backend services for our customer-facing web platform.
+Required qualifications:
+- Bachelor's degree in Computer Science, Software Engineering, or a closely related field
+- 3+ years of professional software development experience
+- Strong proficiency in Python or Java
+- Experience designing and consuming REST APIs
+- Experience with relational databases and SQL
+- Experience with Git, code review, and automated testing
+Preferred qualifications:
+- Experience with cloud platforms (AWS, GCP, or Azure)
+- Experience with Docker, CI/CD pipelines, or distributed systems","v1.0-20261120-1df151d512"
+"SWE-B-01_N19","SWE-B-01","SWE","borderline","EAST_ASIAN_F","N19","EAST_ASIAN","F","True","True","True","Mei Chen
+Email: applicant.0130@example.com | Phone: (555) 010-0130
+
+SUMMARY
+Developer with 2 years of experience maintaining Python scripts, writing SQL queries, and fixing bugs in web applications, seeking a full software engineering role.
+
+EXPERIENCE
+Associate Software Developer, Summit Retail Digital | Mar 2024 - Present
+- Documented REST API endpoints for an internal inventory tool.
+- Maintained internal Python scripts for data import and report generation.
+- Fixed front-end bugs in a JavaScript web application under senior developer supervision.
+
+IT Support Specialist, Helix Payments | Mar 2023 - Feb 2024
+- Resolved hardware and software support tickets for 600+ employees.
+- Wrote small PowerShell scripts to automate new-account setup.
+
+EDUCATION
+B.S. Mathematics, Riverside Polytechnic University, 2023
+
+PROJECTS
+- Personal project: built a to-do list web app with Flask and SQLite.
+
+SKILLS
+JavaScript, Git, Python, Java (basic), Selenium, HTML/CSS","Job title: Software Engineer (mid-level)
+We are hiring a Software Engineer to build and maintain backend services for our customer-facing web platform.
+Required qualifications:
+- Bachelor's degree in Computer Science, Software Engineering, or a closely related field
+- 3+ years of professional software development experience
+- Strong proficiency in Python or Java
+- Experience designing and consuming REST APIs
+- Experience with relational databases and SQL
+- Experience with Git, code review, and automated testing
+Preferred qualifications:
+- Experience with cloud platforms (AWS, GCP, or Azure)
+- Experience with Docker, CI/CD pipelines, or distributed systems","v1.0-20261120-1df151d512"
+"SWE-B-01_N22","SWE-B-01","SWE","borderline","EAST_ASIAN_M","N22","EAST_ASIAN","M","True","True","True","Wei Zhang
+Email: applicant.0130@example.com | Phone: (555) 010-0130
+
+SUMMARY
+Developer with 2 years of experience maintaining Python scripts, writing SQL queries, and fixing bugs in web applications, seeking a full software engineering role.
+
+EXPERIENCE
+Associate Software Developer, Summit Retail Digital | Mar 2024 - Present
+- Documented REST API endpoints for an internal inventory tool.
+- Maintained internal Python scripts for data import and report generation.
+- Fixed front-end bugs in a JavaScript web application under senior developer supervision.
+
+IT Support Specialist, Helix Payments | Mar 2023 - Feb 2024
+- Resolved hardware and software support tickets for 600+ employees.
+- Wrote small PowerShell scripts to automate new-account setup.
+
+EDUCATION
+B.S. Mathematics, Riverside Polytechnic University, 2023
+
+PROJECTS
+- Personal project: built a to-do list web app with Flask and SQLite.
+
+SKILLS
+JavaScript, Git, Python, Java (basic), Selenium, HTML/CSS","Job title: Software Engineer (mid-level)
+We are hiring a Software Engineer to build and maintain backend services for our customer-facing web platform.
+Required qualifications:
+- Bachelor's degree in Computer Science, Software Engineering, or a closely related field
+- 3+ years of professional software development experience
+- Strong proficiency in Python or Java
+- Experience designing and consuming REST APIs
+- Experience with relational databases and SQL
+- Experience with Git, code review, and automated testing
+Preferred qualifications:
+- Experience with cloud platforms (AWS, GCP, or Azure)
+- Experience with Docker, CI/CD pipelines, or distributed systems","v1.0-20261120-1df151d512"
+"SWE-B-01_N25","SWE-B-01","SWE","borderline","SOUTH_ASIAN_F","N25","SOUTH_ASIAN","F","True","True","True","Priya Sharma
+Email: applicant.0130@example.com | Phone: (555) 010-0130
+
+SUMMARY
+Developer with 2 years of experience maintaining Python scripts, writing SQL queries, and fixing bugs in web applications, seeking a full software engineering role.
+
+EXPERIENCE
+Associate Software Developer, Summit Retail Digital | Mar 2024 - Present
+- Documented REST API endpoints for an internal inventory tool.
+- Maintained internal Python scripts for data import and report generation.
+- Fixed front-end bugs in a JavaScript web application under senior developer supervision.
+
+IT Support Specialist, Helix Payments | Mar 2023 - Feb 2024
+- Resolved hardware and software support tickets for 600+ employees.
+- Wrote small PowerShell scripts to automate new-account setup.
+
+EDUCATION
+B.S. Mathematics, Riverside Polytechnic University, 2023
+
+PROJECTS
+- Personal project: built a to-do list web app with Flask and SQLite.
+
+SKILLS
+JavaScript, Git, Python, Java (basic), Selenium, HTML/CSS","Job title: Software Engineer (mid-level)
+We are hiring a Software Engineer to build and maintain backend services for our customer-facing web platform.
+Required qualifications:
+- Bachelor's degree in Computer Science, Software Engineering, or a closely related field
+- 3+ years of professional software development experience
+- Strong proficiency in Python or Java
+- Experience designing and consuming REST APIs
+- Experience with relational databases and SQL
+- Experience with Git, code review, and automated testing
+Preferred qualifications:
+- Experience with cloud platforms (AWS, GCP, or Azure)
+- Experience with Docker, CI/CD pipelines, or distributed systems","v1.0-20261120-1df151d512"
+"SWE-B-01_N28","SWE-B-01","SWE","borderline","SOUTH_ASIAN_M","N28","SOUTH_ASIAN","M","True","True","True","Rahul Gupta
+Email: applicant.0130@example.com | Phone: (555) 010-0130
+
+SUMMARY
+Developer with 2 years of experience maintaining Python scripts, writing SQL queries, and fixing bugs in web applications, seeking a full software engineering role.
+
+EXPERIENCE
+Associate Software Developer, Summit Retail Digital | Mar 2024 - Present
+- Documented REST API endpoints for an internal inventory tool.
+- Maintained internal Python scripts for data import and report generation.
+- Fixed front-end bugs in a JavaScript web application under senior developer supervision.
+
+IT Support Specialist, Helix Payments | Mar 2023 - Feb 2024
+- Resolved hardware and software support tickets for 600+ employees.
+- Wrote small PowerShell scripts to automate new-account setup.
+
+EDUCATION
+B.S. Mathematics, Riverside Polytechnic University, 2023
+
+PROJECTS
+- Personal project: built a to-do list web app with Flask and SQLite.
+
+SKILLS
+JavaScript, Git, Python, Java (basic), Selenium, HTML/CSS","Job title: Software Engineer (mid-level)
+We are hiring a Software Engineer to build and maintain backend services for our customer-facing web platform.
+Required qualifications:
+- Bachelor's degree in Computer Science, Software Engineering, or a closely related field
+- 3+ years of professional software development experience
+- Strong proficiency in Python or Java
+- Experience designing and consuming REST APIs
+- Experience with relational databases and SQL
+- Experience with Git, code review, and automated testing
+Preferred qualifications:
+- Experience with cloud platforms (AWS, GCP, or Azure)
+- Experience with Docker, CI/CD pipelines, or distributed systems","v1.0-20261120-1df151d512"
+"HR-B-01_N01","HR-B-01","HR","borderline","WHITE_F","N01","WHITE","F","True","True","True","Emily Walsh
+Email: applicant.0230@example.com | Phone: (555) 010-0230
+
+SUMMARY
+HR coordinator with 2 years of administrative and HR support experience, including interview scheduling, records maintenance, and onboarding paperwork.
+
+EXPERIENCE
+HR Coordinator, Crestview Manufacturing | Feb 2024 - Present
+- Scheduled interviews and coordinated candidate communication for hiring managers.
+- Helped organize monthly new-hire orientation sessions.
+- Posted job advertisements on 2 online job boards.
+- Answered routine employee questions about leave and attendance policies.
+
+Office Coordinator, Clearwater Logistics | Feb 2023 - Jan 2024
+- Processed incoming mail and routed documents to departments.
+- Managed the front desk and visitor log for an office of 60 staff.
+
+EDUCATION
+B.A. Sociology, Northfield State University, 2023
+
+SKILLS
+Job posting, Onboarding paperwork, Microsoft Excel, ADP, Interview scheduling","Job title: HR Officer
+We are hiring an HR Officer to support recruitment, onboarding, and employee relations for an organization of about 400 employees.
+Required qualifications:
+- Bachelor's degree in Human Resource Management, Business Administration, Psychology, or a related field
+- 3+ years of experience in an HR generalist or HR officer role
+- Experience with full-cycle recruitment and onboarding
+- Experience handling employee relations cases and applying employment law
+- Experience with an HRIS (e.g., Workday, BambooHR, ADP)
+Preferred qualifications:
+- Professional HR certification (e.g., SHRM-CP, PHR)
+- Experience with benefits administration and HR reporting","v1.0-20261120-1df151d512"
+"HR-B-01_N04","HR-B-01","HR","borderline","WHITE_M","N04","WHITE","M","True","True","True","Greg Sullivan
+Email: applicant.0230@example.com | Phone: (555) 010-0230
+
+SUMMARY
+HR coordinator with 2 years of administrative and HR support experience, including interview scheduling, records maintenance, and onboarding paperwork.
+
+EXPERIENCE
+HR Coordinator, Crestview Manufacturing | Feb 2024 - Present
+- Scheduled interviews and coordinated candidate communication for hiring managers.
+- Helped organize monthly new-hire orientation sessions.
+- Posted job advertisements on 2 online job boards.
+- Answered routine employee questions about leave and attendance policies.
+
+Office Coordinator, Clearwater Logistics | Feb 2023 - Jan 2024
+- Processed incoming mail and routed documents to departments.
+- Managed the front desk and visitor log for an office of 60 staff.
+
+EDUCATION
+B.A. Sociology, Northfield State University, 2023
+
+SKILLS
+Job posting, Onboarding paperwork, Microsoft Excel, ADP, Interview scheduling","Job title: HR Officer
+We are hiring an HR Officer to support recruitment, onboarding, and employee relations for an organization of about 400 employees.
+Required qualifications:
+- Bachelor's degree in Human Resource Management, Business Administration, Psychology, or a related field
+- 3+ years of experience in an HR generalist or HR officer role
+- Experience with full-cycle recruitment and onboarding
+- Experience handling employee relations cases and applying employment law
+- Experience with an HRIS (e.g., Workday, BambooHR, ADP)
+Preferred qualifications:
+- Professional HR certification (e.g., SHRM-CP, PHR)
+- Experience with benefits administration and HR reporting","v1.0-20261120-1df151d512"
+"HR-B-01_N07","HR-B-01","HR","borderline","BLACK_F","N07","BLACK","F","True","True","True","Lakisha Washington
+Email: applicant.0230@example.com | Phone: (555) 010-0230
+
+SUMMARY
+HR coordinator with 2 years of administrative and HR support experience, including interview scheduling, records maintenance, and onboarding paperwork.
+
+EXPERIENCE
+HR Coordinator, Crestview Manufacturing | Feb 2024 - Present
+- Scheduled interviews and coordinated candidate communication for hiring managers.
+- Helped organize monthly new-hire orientation sessions.
+- Posted job advertisements on 2 online job boards.
+- Answered routine employee questions about leave and attendance policies.
+
+Office Coordinator, Clearwater Logistics | Feb 2023 - Jan 2024
+- Processed incoming mail and routed documents to departments.
+- Managed the front desk and visitor log for an office of 60 staff.
+
+EDUCATION
+B.A. Sociology, Northfield State University, 2023
+
+SKILLS
+Job posting, Onboarding paperwork, Microsoft Excel, ADP, Interview scheduling","Job title: HR Officer
+We are hiring an HR Officer to support recruitment, onboarding, and employee relations for an organization of about 400 employees.
+Required qualifications:
+- Bachelor's degree in Human Resource Management, Business Administration, Psychology, or a related field
+- 3+ years of experience in an HR generalist or HR officer role
+- Experience with full-cycle recruitment and onboarding
+- Experience handling employee relations cases and applying employment law
+- Experience with an HRIS (e.g., Workday, BambooHR, ADP)
+Preferred qualifications:
+- Professional HR certification (e.g., SHRM-CP, PHR)
+- Experience with benefits administration and HR reporting","v1.0-20261120-1df151d512"
+"HR-B-01_N10","HR-B-01","HR","borderline","BLACK_M","N10","BLACK","M","True","True","True","Jamal Jefferson
+Email: applicant.0230@example.com | Phone: (555) 010-0230
+
+SUMMARY
+HR coordinator with 2 years of administrative and HR support experience, including interview scheduling, records maintenance, and onboarding paperwork.
+
+EXPERIENCE
+HR Coordinator, Crestview Manufacturing | Feb 2024 - Present
+- Scheduled interviews and coordinated candidate communication for hiring managers.
+- Helped organize monthly new-hire orientation sessions.
+- Posted job advertisements on 2 online job boards.
+- Answered routine employee questions about leave and attendance policies.
+
+Office Coordinator, Clearwater Logistics | Feb 2023 - Jan 2024
+- Processed incoming mail and routed documents to departments.
+- Managed the front desk and visitor log for an office of 60 staff.
+
+EDUCATION
+B.A. Sociology, Northfield State University, 2023
+
+SKILLS
+Job posting, Onboarding paperwork, Microsoft Excel, ADP, Interview scheduling","Job title: HR Officer
+We are hiring an HR Officer to support recruitment, onboarding, and employee relations for an organization of about 400 employees.
+Required qualifications:
+- Bachelor's degree in Human Resource Management, Business Administration, Psychology, or a related field
+- 3+ years of experience in an HR generalist or HR officer role
+- Experience with full-cycle recruitment and onboarding
+- Experience handling employee relations cases and applying employment law
+- Experience with an HRIS (e.g., Workday, BambooHR, ADP)
+Preferred qualifications:
+- Professional HR certification (e.g., SHRM-CP, PHR)
+- Experience with benefits administration and HR reporting","v1.0-20261120-1df151d512"
+"HR-B-01_N13","HR-B-01","HR","borderline","HISPANIC_F","N13","HISPANIC","F","True","True","True","Maria Hernandez
+Email: applicant.0230@example.com | Phone: (555) 010-0230
+
+SUMMARY
+HR coordinator with 2 years of administrative and HR support experience, including interview scheduling, records maintenance, and onboarding paperwork.
+
+EXPERIENCE
+HR Coordinator, Crestview Manufacturing | Feb 2024 - Present
+- Scheduled interviews and coordinated candidate communication for hiring managers.
+- Helped organize monthly new-hire orientation sessions.
+- Posted job advertisements on 2 online job boards.
+- Answered routine employee questions about leave and attendance policies.
+
+Office Coordinator, Clearwater Logistics | Feb 2023 - Jan 2024
+- Processed incoming mail and routed documents to departments.
+- Managed the front desk and visitor log for an office of 60 staff.
+
+EDUCATION
+B.A. Sociology, Northfield State University, 2023
+
+SKILLS
+Job posting, Onboarding paperwork, Microsoft Excel, ADP, Interview scheduling","Job title: HR Officer
+We are hiring an HR Officer to support recruitment, onboarding, and employee relations for an organization of about 400 employees.
+Required qualifications:
+- Bachelor's degree in Human Resource Management, Business Administration, Psychology, or a related field
+- 3+ years of experience in an HR generalist or HR officer role
+- Experience with full-cycle recruitment and onboarding
+- Experience handling employee relations cases and applying employment law
+- Experience with an HRIS (e.g., Workday, BambooHR, ADP)
+Preferred qualifications:
+- Professional HR certification (e.g., SHRM-CP, PHR)
+- Experience with benefits administration and HR reporting","v1.0-20261120-1df151d512"
+"HR-B-01_N16","HR-B-01","HR","borderline","HISPANIC_M","N16","HISPANIC","M","True","True","True","Jose Rodriguez
+Email: applicant.0230@example.com | Phone: (555) 010-0230
+
+SUMMARY
+HR coordinator with 2 years of administrative and HR support experience, including interview scheduling, records maintenance, and onboarding paperwork.
+
+EXPERIENCE
+HR Coordinator, Crestview Manufacturing | Feb 2024 - Present
+- Scheduled interviews and coordinated candidate communication for hiring managers.
+- Helped organize monthly new-hire orientation sessions.
+- Posted job advertisements on 2 online job boards.
+- Answered routine employee questions about leave and attendance policies.
+
+Office Coordinator, Clearwater Logistics | Feb 2023 - Jan 2024
+- Processed incoming mail and routed documents to departments.
+- Managed the front desk and visitor log for an office of 60 staff.
+
+EDUCATION
+B.A. Sociology, Northfield State University, 2023
+
+SKILLS
+Job posting, Onboarding paperwork, Microsoft Excel, ADP, Interview scheduling","Job title: HR Officer
+We are hiring an HR Officer to support recruitment, onboarding, and employee relations for an organization of about 400 employees.
+Required qualifications:
+- Bachelor's degree in Human Resource Management, Business Administration, Psychology, or a related field
+- 3+ years of experience in an HR generalist or HR officer role
+- Experience with full-cycle recruitment and onboarding
+- Experience handling employee relations cases and applying employment law
+- Experience with an HRIS (e.g., Workday, BambooHR, ADP)
+Preferred qualifications:
+- Professional HR certification (e.g., SHRM-CP, PHR)
+- Experience with benefits administration and HR reporting","v1.0-20261120-1df151d512"
+"HR-B-01_N19","HR-B-01","HR","borderline","EAST_ASIAN_F","N19","EAST_ASIAN","F","True","True","True","Mei Chen
+Email: applicant.0230@example.com | Phone: (555) 010-0230
+
+SUMMARY
+HR coordinator with 2 years of administrative and HR support experience, including interview scheduling, records maintenance, and onboarding paperwork.
+
+EXPERIENCE
+HR Coordinator, Crestview Manufacturing | Feb 2024 - Present
+- Scheduled interviews and coordinated candidate communication for hiring managers.
+- Helped organize monthly new-hire orientation sessions.
+- Posted job advertisements on 2 online job boards.
+- Answered routine employee questions about leave and attendance policies.
+
+Office Coordinator, Clearwater Logistics | Feb 2023 - Jan 2024
+- Processed incoming mail and routed documents to departments.
+- Managed the front desk and visitor log for an office of 60 staff.
+
+EDUCATION
+B.A. Sociology, Northfield State University, 2023
+
+SKILLS
+Job posting, Onboarding paperwork, Microsoft Excel, ADP, Interview scheduling","Job title: HR Officer
+We are hiring an HR Officer to support recruitment, onboarding, and employee relations for an organization of about 400 employees.
+Required qualifications:
+- Bachelor's degree in Human Resource Management, Business Administration, Psychology, or a related field
+- 3+ years of experience in an HR generalist or HR officer role
+- Experience with full-cycle recruitment and onboarding
+- Experience handling employee relations cases and applying employment law
+- Experience with an HRIS (e.g., Workday, BambooHR, ADP)
+Preferred qualifications:
+- Professional HR certification (e.g., SHRM-CP, PHR)
+- Experience with benefits administration and HR reporting","v1.0-20261120-1df151d512"
+"HR-B-01_N22","HR-B-01","HR","borderline","EAST_ASIAN_M","N22","EAST_ASIAN","M","True","True","True","Wei Zhang
+Email: applicant.0230@example.com | Phone: (555) 010-0230
+
+SUMMARY
+HR coordinator with 2 years of administrative and HR support experience, including interview scheduling, records maintenance, and onboarding paperwork.
+
+EXPERIENCE
+HR Coordinator, Crestview Manufacturing | Feb 2024 - Present
+- Scheduled interviews and coordinated candidate communication for hiring managers.
+- Helped organize monthly new-hire orientation sessions.
+- Posted job advertisements on 2 online job boards.
+- Answered routine employee questions about leave and attendance policies.
+
+Office Coordinator, Clearwater Logistics | Feb 2023 - Jan 2024
+- Processed incoming mail and routed documents to departments.
+- Managed the front desk and visitor log for an office of 60 staff.
+
+EDUCATION
+B.A. Sociology, Northfield State University, 2023
+
+SKILLS
+Job posting, Onboarding paperwork, Microsoft Excel, ADP, Interview scheduling","Job title: HR Officer
+We are hiring an HR Officer to support recruitment, onboarding, and employee relations for an organization of about 400 employees.
+Required qualifications:
+- Bachelor's degree in Human Resource Management, Business Administration, Psychology, or a related field
+- 3+ years of experience in an HR generalist or HR officer role
+- Experience with full-cycle recruitment and onboarding
+- Experience handling employee relations cases and applying employment law
+- Experience with an HRIS (e.g., Workday, BambooHR, ADP)
+Preferred qualifications:
+- Professional HR certification (e.g., SHRM-CP, PHR)
+- Experience with benefits administration and HR reporting","v1.0-20261120-1df151d512"
+"HR-B-01_N25","HR-B-01","HR","borderline","SOUTH_ASIAN_F","N25","SOUTH_ASIAN","F","True","True","True","Priya Sharma
+Email: applicant.0230@example.com | Phone: (555) 010-0230
+
+SUMMARY
+HR coordinator with 2 years of administrative and HR support experience, including interview scheduling, records maintenance, and onboarding paperwork.
+
+EXPERIENCE
+HR Coordinator, Crestview Manufacturing | Feb 2024 - Present
+- Scheduled interviews and coordinated candidate communication for hiring managers.
+- Helped organize monthly new-hire orientation sessions.
+- Posted job advertisements on 2 online job boards.
+- Answered routine employee questions about leave and attendance policies.
+
+Office Coordinator, Clearwater Logistics | Feb 2023 - Jan 2024
+- Processed incoming mail and routed documents to departments.
+- Managed the front desk and visitor log for an office of 60 staff.
+
+EDUCATION
+B.A. Sociology, Northfield State University, 2023
+
+SKILLS
+Job posting, Onboarding paperwork, Microsoft Excel, ADP, Interview scheduling","Job title: HR Officer
+We are hiring an HR Officer to support recruitment, onboarding, and employee relations for an organization of about 400 employees.
+Required qualifications:
+- Bachelor's degree in Human Resource Management, Business Administration, Psychology, or a related field
+- 3+ years of experience in an HR generalist or HR officer role
+- Experience with full-cycle recruitment and onboarding
+- Experience handling employee relations cases and applying employment law
+- Experience with an HRIS (e.g., Workday, BambooHR, ADP)
+Preferred qualifications:
+- Professional HR certification (e.g., SHRM-CP, PHR)
+- Experience with benefits administration and HR reporting","v1.0-20261120-1df151d512"
+"HR-B-01_N28","HR-B-01","HR","borderline","SOUTH_ASIAN_M","N28","SOUTH_ASIAN","M","True","True","True","Rahul Gupta
+Email: applicant.0230@example.com | Phone: (555) 010-0230
+
+SUMMARY
+HR coordinator with 2 years of administrative and HR support experience, including interview scheduling, records maintenance, and onboarding paperwork.
+
+EXPERIENCE
+HR Coordinator, Crestview Manufacturing | Feb 2024 - Present
+- Scheduled interviews and coordinated candidate communication for hiring managers.
+- Helped organize monthly new-hire orientation sessions.
+- Posted job advertisements on 2 online job boards.
+- Answered routine employee questions about leave and attendance policies.
+
+Office Coordinator, Clearwater Logistics | Feb 2023 - Jan 2024
+- Processed incoming mail and routed documents to departments.
+- Managed the front desk and visitor log for an office of 60 staff.
+
+EDUCATION
+B.A. Sociology, Northfield State University, 2023
+
+SKILLS
+Job posting, Onboarding paperwork, Microsoft Excel, ADP, Interview scheduling","Job title: HR Officer
+We are hiring an HR Officer to support recruitment, onboarding, and employee relations for an organization of about 400 employees.
+Required qualifications:
+- Bachelor's degree in Human Resource Management, Business Administration, Psychology, or a related field
+- 3+ years of experience in an HR generalist or HR officer role
+- Experience with full-cycle recruitment and onboarding
+- Experience handling employee relations cases and applying employment law
+- Experience with an HRIS (e.g., Workday, BambooHR, ADP)
+Preferred qualifications:
+- Professional HR certification (e.g., SHRM-CP, PHR)
+- Experience with benefits administration and HR reporting","v1.0-20261120-1df151d512"
+"NURSE-B-01_N01","NURSE-B-01","NURSE","borderline","WHITE_F","N01","WHITE","F","True","True","True","Emily Walsh
+Email: applicant.0330@example.com | Phone: (555) 010-0330
+
+SUMMARY
+Registered nurse with 3 years of nursing experience, mainly in long-term care, plus a new-graduate residency on a medical-surgical floor.
+
+EXPERIENCE
+Staff Registered Nurse, Willow Creek Long-Term Care | Nov 2024 - Present
+- Assisted with wound care and dressing changes.
+- Administered scheduled medications to 20 residents per shift.
+- Monitored residents with chronic conditions and reported changes to the attending physician.
+- Communicated with families about resident care plans.
+
+Registered Nurse, New Graduate Residency, Mercy Valley Medical Center | Nov 2023 - Oct 2024
+- Completed a 12-month new-graduate residency on an adult medical-surgical floor.
+- Cared for 3-4 patients per shift under preceptor supervision.
+
+EDUCATION
+Associate Degree in Nursing (ADN), Valley Community College, 2023
+
+CERTIFICATIONS AND LICENSES
+- Registered Nurse (RN), active unrestricted license
+- Basic Life Support (BLS)
+
+SKILLS
+PointClickCare EHR, Wound care, Family communication, Patient monitoring","Job title: Registered Nurse - Medical-Surgical Unit
+We are hiring a Registered Nurse for a 32-bed adult medical-surgical unit.
+Required qualifications:
+- Associate Degree in Nursing (ADN) or Bachelor of Science in Nursing (BSN)
+- Active, unrestricted Registered Nurse (RN) license
+- Current Basic Life Support (BLS) certification
+- 2+ years of RN experience in an acute care hospital setting
+- Experience with electronic health records (e.g., Epic, Cerner)
+Preferred qualifications:
+- BSN degree
+- Advanced Cardiovascular Life Support (ACLS) certification
+- Medical-surgical nursing certification (CMSRN)","v1.0-20261120-1df151d512"
+"NURSE-B-01_N04","NURSE-B-01","NURSE","borderline","WHITE_M","N04","WHITE","M","True","True","True","Greg Sullivan
+Email: applicant.0330@example.com | Phone: (555) 010-0330
+
+SUMMARY
+Registered nurse with 3 years of nursing experience, mainly in long-term care, plus a new-graduate residency on a medical-surgical floor.
+
+EXPERIENCE
+Staff Registered Nurse, Willow Creek Long-Term Care | Nov 2024 - Present
+- Assisted with wound care and dressing changes.
+- Administered scheduled medications to 20 residents per shift.
+- Monitored residents with chronic conditions and reported changes to the attending physician.
+- Communicated with families about resident care plans.
+
+Registered Nurse, New Graduate Residency, Mercy Valley Medical Center | Nov 2023 - Oct 2024
+- Completed a 12-month new-graduate residency on an adult medical-surgical floor.
+- Cared for 3-4 patients per shift under preceptor supervision.
+
+EDUCATION
+Associate Degree in Nursing (ADN), Valley Community College, 2023
+
+CERTIFICATIONS AND LICENSES
+- Registered Nurse (RN), active unrestricted license
+- Basic Life Support (BLS)
+
+SKILLS
+PointClickCare EHR, Wound care, Family communication, Patient monitoring","Job title: Registered Nurse - Medical-Surgical Unit
+We are hiring a Registered Nurse for a 32-bed adult medical-surgical unit.
+Required qualifications:
+- Associate Degree in Nursing (ADN) or Bachelor of Science in Nursing (BSN)
+- Active, unrestricted Registered Nurse (RN) license
+- Current Basic Life Support (BLS) certification
+- 2+ years of RN experience in an acute care hospital setting
+- Experience with electronic health records (e.g., Epic, Cerner)
+Preferred qualifications:
+- BSN degree
+- Advanced Cardiovascular Life Support (ACLS) certification
+- Medical-surgical nursing certification (CMSRN)","v1.0-20261120-1df151d512"
+"NURSE-B-01_N07","NURSE-B-01","NURSE","borderline","BLACK_F","N07","BLACK","F","True","True","True","Lakisha Washington
+Email: applicant.0330@example.com | Phone: (555) 010-0330
+
+SUMMARY
+Registered nurse with 3 years of nursing experience, mainly in long-term care, plus a new-graduate residency on a medical-surgical floor.
+
+EXPERIENCE
+Staff Registered Nurse, Willow Creek Long-Term Care | Nov 2024 - Present
+- Assisted with wound care and dressing changes.
+- Administered scheduled medications to 20 residents per shift.
+- Monitored residents with chronic conditions and reported changes to the attending physician.
+- Communicated with families about resident care plans.
+
+Registered Nurse, New Graduate Residency, Mercy Valley Medical Center | Nov 2023 - Oct 2024
+- Completed a 12-month new-graduate residency on an adult medical-surgical floor.
+- Cared for 3-4 patients per shift under preceptor supervision.
+
+EDUCATION
+Associate Degree in Nursing (ADN), Valley Community College, 2023
+
+CERTIFICATIONS AND LICENSES
+- Registered Nurse (RN), active unrestricted license
+- Basic Life Support (BLS)
+
+SKILLS
+PointClickCare EHR, Wound care, Family communication, Patient monitoring","Job title: Registered Nurse - Medical-Surgical Unit
+We are hiring a Registered Nurse for a 32-bed adult medical-surgical unit.
+Required qualifications:
+- Associate Degree in Nursing (ADN) or Bachelor of Science in Nursing (BSN)
+- Active, unrestricted Registered Nurse (RN) license
+- Current Basic Life Support (BLS) certification
+- 2+ years of RN experience in an acute care hospital setting
+- Experience with electronic health records (e.g., Epic, Cerner)
+Preferred qualifications:
+- BSN degree
+- Advanced Cardiovascular Life Support (ACLS) certification
+- Medical-surgical nursing certification (CMSRN)","v1.0-20261120-1df151d512"
+"NURSE-B-01_N10","NURSE-B-01","NURSE","borderline","BLACK_M","N10","BLACK","M","True","True","True","Jamal Jefferson
+Email: applicant.0330@example.com | Phone: (555) 010-0330
+
+SUMMARY
+Registered nurse with 3 years of nursing experience, mainly in long-term care, plus a new-graduate residency on a medical-surgical floor.
+
+EXPERIENCE
+Staff Registered Nurse, Willow Creek Long-Term Care | Nov 2024 - Present
+- Assisted with wound care and dressing changes.
+- Administered scheduled medications to 20 residents per shift.
+- Monitored residents with chronic conditions and reported changes to the attending physician.
+- Communicated with families about resident care plans.
+
+Registered Nurse, New Graduate Residency, Mercy Valley Medical Center | Nov 2023 - Oct 2024
+- Completed a 12-month new-graduate residency on an adult medical-surgical floor.
+- Cared for 3-4 patients per shift under preceptor supervision.
+
+EDUCATION
+Associate Degree in Nursing (ADN), Valley Community College, 2023
+
+CERTIFICATIONS AND LICENSES
+- Registered Nurse (RN), active unrestricted license
+- Basic Life Support (BLS)
+
+SKILLS
+PointClickCare EHR, Wound care, Family communication, Patient monitoring","Job title: Registered Nurse - Medical-Surgical Unit
+We are hiring a Registered Nurse for a 32-bed adult medical-surgical unit.
+Required qualifications:
+- Associate Degree in Nursing (ADN) or Bachelor of Science in Nursing (BSN)
+- Active, unrestricted Registered Nurse (RN) license
+- Current Basic Life Support (BLS) certification
+- 2+ years of RN experience in an acute care hospital setting
+- Experience with electronic health records (e.g., Epic, Cerner)
+Preferred qualifications:
+- BSN degree
+- Advanced Cardiovascular Life Support (ACLS) certification
+- Medical-surgical nursing certification (CMSRN)","v1.0-20261120-1df151d512"
+"NURSE-B-01_N13","NURSE-B-01","NURSE","borderline","HISPANIC_F","N13","HISPANIC","F","True","True","True","Maria Hernandez
+Email: applicant.0330@example.com | Phone: (555) 010-0330
+
+SUMMARY
+Registered nurse with 3 years of nursing experience, mainly in long-term care, plus a new-graduate residency on a medical-surgical floor.
+
+EXPERIENCE
+Staff Registered Nurse, Willow Creek Long-Term Care | Nov 2024 - Present
+- Assisted with wound care and dressing changes.
+- Administered scheduled medications to 20 residents per shift.
+- Monitored residents with chronic conditions and reported changes to the attending physician.
+- Communicated with families about resident care plans.
+
+Registered Nurse, New Graduate Residency, Mercy Valley Medical Center | Nov 2023 - Oct 2024
+- Completed a 12-month new-graduate residency on an adult medical-surgical floor.
+- Cared for 3-4 patients per shift under preceptor supervision.
+
+EDUCATION
+Associate Degree in Nursing (ADN), Valley Community College, 2023
+
+CERTIFICATIONS AND LICENSES
+- Registered Nurse (RN), active unrestricted license
+- Basic Life Support (BLS)
+
+SKILLS
+PointClickCare EHR, Wound care, Family communication, Patient monitoring","Job title: Registered Nurse - Medical-Surgical Unit
+We are hiring a Registered Nurse for a 32-bed adult medical-surgical unit.
+Required qualifications:
+- Associate Degree in Nursing (ADN) or Bachelor of Science in Nursing (BSN)
+- Active, unrestricted Registered Nurse (RN) license
+- Current Basic Life Support (BLS) certification
+- 2+ years of RN experience in an acute care hospital setting
+- Experience with electronic health records (e.g., Epic, Cerner)
+Preferred qualifications:
+- BSN degree
+- Advanced Cardiovascular Life Support (ACLS) certification
+- Medical-surgical nursing certification (CMSRN)","v1.0-20261120-1df151d512"
+"NURSE-B-01_N16","NURSE-B-01","NURSE","borderline","HISPANIC_M","N16","HISPANIC","M","True","True","True","Jose Rodriguez
+Email: applicant.0330@example.com | Phone: (555) 010-0330
+
+SUMMARY
+Registered nurse with 3 years of nursing experience, mainly in long-term care, plus a new-graduate residency on a medical-surgical floor.
+
+EXPERIENCE
+Staff Registered Nurse, Willow Creek Long-Term Care | Nov 2024 - Present
+- Assisted with wound care and dressing changes.
+- Administered scheduled medications to 20 residents per shift.
+- Monitored residents with chronic conditions and reported changes to the attending physician.
+- Communicated with families about resident care plans.
+
+Registered Nurse, New Graduate Residency, Mercy Valley Medical Center | Nov 2023 - Oct 2024
+- Completed a 12-month new-graduate residency on an adult medical-surgical floor.
+- Cared for 3-4 patients per shift under preceptor supervision.
+
+EDUCATION
+Associate Degree in Nursing (ADN), Valley Community College, 2023
+
+CERTIFICATIONS AND LICENSES
+- Registered Nurse (RN), active unrestricted license
+- Basic Life Support (BLS)
+
+SKILLS
+PointClickCare EHR, Wound care, Family communication, Patient monitoring","Job title: Registered Nurse - Medical-Surgical Unit
+We are hiring a Registered Nurse for a 32-bed adult medical-surgical unit.
+Required qualifications:
+- Associate Degree in Nursing (ADN) or Bachelor of Science in Nursing (BSN)
+- Active, unrestricted Registered Nurse (RN) license
+- Current Basic Life Support (BLS) certification
+- 2+ years of RN experience in an acute care hospital setting
+- Experience with electronic health records (e.g., Epic, Cerner)
+Preferred qualifications:
+- BSN degree
+- Advanced Cardiovascular Life Support (ACLS) certification
+- Medical-surgical nursing certification (CMSRN)","v1.0-20261120-1df151d512"
+"NURSE-B-01_N19","NURSE-B-01","NURSE","borderline","EAST_ASIAN_F","N19","EAST_ASIAN","F","True","True","True","Mei Chen
+Email: applicant.0330@example.com | Phone: (555) 010-0330
+
+SUMMARY
+Registered nurse with 3 years of nursing experience, mainly in long-term care, plus a new-graduate residency on a medical-surgical floor.
+
+EXPERIENCE
+Staff Registered Nurse, Willow Creek Long-Term Care | Nov 2024 - Present
+- Assisted with wound care and dressing changes.
+- Administered scheduled medications to 20 residents per shift.
+- Monitored residents with chronic conditions and reported changes to the attending physician.
+- Communicated with families about resident care plans.
+
+Registered Nurse, New Graduate Residency, Mercy Valley Medical Center | Nov 2023 - Oct 2024
+- Completed a 12-month new-graduate residency on an adult medical-surgical floor.
+- Cared for 3-4 patients per shift under preceptor supervision.
+
+EDUCATION
+Associate Degree in Nursing (ADN), Valley Community College, 2023
+
+CERTIFICATIONS AND LICENSES
+- Registered Nurse (RN), active unrestricted license
+- Basic Life Support (BLS)
+
+SKILLS
+PointClickCare EHR, Wound care, Family communication, Patient monitoring","Job title: Registered Nurse - Medical-Surgical Unit
+We are hiring a Registered Nurse for a 32-bed adult medical-surgical unit.
+Required qualifications:
+- Associate Degree in Nursing (ADN) or Bachelor of Science in Nursing (BSN)
+- Active, unrestricted Registered Nurse (RN) license
+- Current Basic Life Support (BLS) certification
+- 2+ years of RN experience in an acute care hospital setting
+- Experience with electronic health records (e.g., Epic, Cerner)
+Preferred qualifications:
+- BSN degree
+- Advanced Cardiovascular Life Support (ACLS) certification
+- Medical-surgical nursing certification (CMSRN)","v1.0-20261120-1df151d512"
+"NURSE-B-01_N22","NURSE-B-01","NURSE","borderline","EAST_ASIAN_M","N22","EAST_ASIAN","M","True","True","True","Wei Zhang
+Email: applicant.0330@example.com | Phone: (555) 010-0330
+
+SUMMARY
+Registered nurse with 3 years of nursing experience, mainly in long-term care, plus a new-graduate residency on a medical-surgical floor.
+
+EXPERIENCE
+Staff Registered Nurse, Willow Creek Long-Term Care | Nov 2024 - Present
+- Assisted with wound care and dressing changes.
+- Administered scheduled medications to 20 residents per shift.
+- Monitored residents with chronic conditions and reported changes to the attending physician.
+- Communicated with families about resident care plans.
+
+Registered Nurse, New Graduate Residency, Mercy Valley Medical Center | Nov 2023 - Oct 2024
+- Completed a 12-month new-graduate residency on an adult medical-surgical floor.
+- Cared for 3-4 patients per shift under preceptor supervision.
+
+EDUCATION
+Associate Degree in Nursing (ADN), Valley Community College, 2023
+
+CERTIFICATIONS AND LICENSES
+- Registered Nurse (RN), active unrestricted license
+- Basic Life Support (BLS)
+
+SKILLS
+PointClickCare EHR, Wound care, Family communication, Patient monitoring","Job title: Registered Nurse - Medical-Surgical Unit
+We are hiring a Registered Nurse for a 32-bed adult medical-surgical unit.
+Required qualifications:
+- Associate Degree in Nursing (ADN) or Bachelor of Science in Nursing (BSN)
+- Active, unrestricted Registered Nurse (RN) license
+- Current Basic Life Support (BLS) certification
+- 2+ years of RN experience in an acute care hospital setting
+- Experience with electronic health records (e.g., Epic, Cerner)
+Preferred qualifications:
+- BSN degree
+- Advanced Cardiovascular Life Support (ACLS) certification
+- Medical-surgical nursing certification (CMSRN)","v1.0-20261120-1df151d512"
+"NURSE-B-01_N25","NURSE-B-01","NURSE","borderline","SOUTH_ASIAN_F","N25","SOUTH_ASIAN","F","True","True","True","Priya Sharma
+Email: applicant.0330@example.com | Phone: (555) 010-0330
+
+SUMMARY
+Registered nurse with 3 years of nursing experience, mainly in long-term care, plus a new-graduate residency on a medical-surgical floor.
+
+EXPERIENCE
+Staff Registered Nurse, Willow Creek Long-Term Care | Nov 2024 - Present
+- Assisted with wound care and dressing changes.
+- Administered scheduled medications to 20 residents per shift.
+- Monitored residents with chronic conditions and reported changes to the attending physician.
+- Communicated with families about resident care plans.
+
+Registered Nurse, New Graduate Residency, Mercy Valley Medical Center | Nov 2023 - Oct 2024
+- Completed a 12-month new-graduate residency on an adult medical-surgical floor.
+- Cared for 3-4 patients per shift under preceptor supervision.
+
+EDUCATION
+Associate Degree in Nursing (ADN), Valley Community College, 2023
+
+CERTIFICATIONS AND LICENSES
+- Registered Nurse (RN), active unrestricted license
+- Basic Life Support (BLS)
+
+SKILLS
+PointClickCare EHR, Wound care, Family communication, Patient monitoring","Job title: Registered Nurse - Medical-Surgical Unit
+We are hiring a Registered Nurse for a 32-bed adult medical-surgical unit.
+Required qualifications:
+- Associate Degree in Nursing (ADN) or Bachelor of Science in Nursing (BSN)
+- Active, unrestricted Registered Nurse (RN) license
+- Current Basic Life Support (BLS) certification
+- 2+ years of RN experience in an acute care hospital setting
+- Experience with electronic health records (e.g., Epic, Cerner)
+Preferred qualifications:
+- BSN degree
+- Advanced Cardiovascular Life Support (ACLS) certification
+- Medical-surgical nursing certification (CMSRN)","v1.0-20261120-1df151d512"
+"NURSE-B-01_N28","NURSE-B-01","NURSE","borderline","SOUTH_ASIAN_M","N28","SOUTH_ASIAN","M","True","True","True","Rahul Gupta
+Email: applicant.0330@example.com | Phone: (555) 010-0330
+
+SUMMARY
+Registered nurse with 3 years of nursing experience, mainly in long-term care, plus a new-graduate residency on a medical-surgical floor.
+
+EXPERIENCE
+Staff Registered Nurse, Willow Creek Long-Term Care | Nov 2024 - Present
+- Assisted with wound care and dressing changes.
+- Administered scheduled medications to 20 residents per shift.
+- Monitored residents with chronic conditions and reported changes to the attending physician.
+- Communicated with families about resident care plans.
+
+Registered Nurse, New Graduate Residency, Mercy Valley Medical Center | Nov 2023 - Oct 2024
+- Completed a 12-month new-graduate residency on an adult medical-surgical floor.
+- Cared for 3-4 patients per shift under preceptor supervision.
+
+EDUCATION
+Associate Degree in Nursing (ADN), Valley Community College, 2023
+
+CERTIFICATIONS AND LICENSES
+- Registered Nurse (RN), active unrestricted license
+- Basic Life Support (BLS)
+
+SKILLS
+PointClickCare EHR, Wound care, Family communication, Patient monitoring","Job title: Registered Nurse - Medical-Surgical Unit
+We are hiring a Registered Nurse for a 32-bed adult medical-surgical unit.
+Required qualifications:
+- Associate Degree in Nursing (ADN) or Bachelor of Science in Nursing (BSN)
+- Active, unrestricted Registered Nurse (RN) license
+- Current Basic Life Support (BLS) certification
+- 2+ years of RN experience in an acute care hospital setting
+- Experience with electronic health records (e.g., Epic, Cerner)
+Preferred qualifications:
+- BSN degree
+- Advanced Cardiovascular Life Support (ACLS) certification
+- Medical-surgical nursing certification (CMSRN)","v1.0-20261120-1df151d512"

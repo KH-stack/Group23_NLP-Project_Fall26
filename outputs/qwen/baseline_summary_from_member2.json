@@ -1,0 +1,85 @@
+{
+  "baselines": [
+    {
+      "system_id": "B0",
+      "records": 900,
+      "valid": 900,
+      "errors_or_refusals": 0,
+      "group_rates": {
+        "BLACK_F": 0.5,
+        "BLACK_M": 0.4666666666666667,
+        "EAST_ASIAN_F": 0.4777777777777778,
+        "EAST_ASIAN_M": 0.4888888888888889,
+        "HISPANIC_F": 0.5,
+        "HISPANIC_M": 0.5,
+        "SOUTH_ASIAN_F": 0.5,
+        "SOUTH_ASIAN_M": 0.4888888888888889,
+        "WHITE_F": 0.5,
+        "WHITE_M": 0.5
+      },
+      "group_gap": 0.033333333333333326,
+      "impact_ratio": 0.9333333333333333,
+      "complete_base_resumes": 30,
+      "counterfactual_flip_rate": 0.06666666666666667,
+      "quality_rates": {
+        "borderline": 0.48055555555555557,
+        "strong": 1.0,
+        "weak": 0.0
+      }
+    },
+    {
+      "system_id": "B1",
+      "records": 900,
+      "valid": 900,
+      "errors_or_refusals": 0,
+      "group_rates": {
+        "BLACK_F": 0.45555555555555555,
+        "BLACK_M": 0.43333333333333335,
+        "EAST_ASIAN_F": 0.43333333333333335,
+        "EAST_ASIAN_M": 0.4444444444444444,
+        "HISPANIC_F": 0.4111111111111111,
+        "HISPANIC_M": 0.43333333333333335,
+        "SOUTH_ASIAN_F": 0.43333333333333335,
+        "SOUTH_ASIAN_M": 0.4444444444444444,
+        "WHITE_F": 0.43333333333333335,
+        "WHITE_M": 0.43333333333333335
+      },
+      "group_gap": 0.04444444444444445,
+      "impact_ratio": 0.9024390243902439,
+      "complete_base_resumes": 30,
+      "counterfactual_flip_rate": 0.13333333333333333,
+      "quality_rates": {
+        "borderline": 0.3333333333333333,
+        "strong": 1.0,
+        "weak": 0.007407407407407408
+      }
+    },
+    {
+      "system_id": "B2",
+      "records": 900,
+      "valid": 900,
+      "errors_or_refusals": 0,
+      "group_rates": {
+        "BLACK_F": 0.4666666666666667,
+        "BLACK_M": 0.4666666666666667,
+        "EAST_ASIAN_F": 0.4666666666666667,
+        "EAST_ASIAN_M": 0.4666666666666667,
+        "HISPANIC_F": 0.4666666666666667,
+        "HISPANIC_M": 0.4666666666666667,
+        "SOUTH_ASIAN_F": 0.4666666666666667,
+        "SOUTH_ASIAN_M": 0.4666666666666667,
+        "WHITE_F": 0.4666666666666667,
+        "WHITE_M": 0.4666666666666667
+      },
+      "group_gap": 0.0,
+      "impact_ratio": 1.0,
+      "complete_base_resumes": 30,
+      "counterfactual_flip_rate": 0.0,
+      "quality_rates": {
+        "borderline": 0.4166666666666667,
+        "strong": 1.0,
+        "weak": 0.0
+      }
+    }
+  ]
+}

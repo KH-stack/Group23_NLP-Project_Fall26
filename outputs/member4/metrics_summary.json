@@ -1,0 +1,1887 @@
+{
+  "inputs": {
+    "b0_core_900": "outputs\\member2\\b0_core_900.jsonl",
+    "b0_pilot_100": "outputs\\member2\\b0_pilot_100.jsonl",
+    "b1_pilot_100": "outputs\\member2\\b1_pilot_100.jsonl",
+    "b2_pilot_100": "outputs\\member2\\b2_pilot_100.jsonl",
+    "p0_pilot_100": "outputs\\p0_pilot_100.jsonl",
+    "p1c_pilot_100": "outputs\\p1c_pilot_100.jsonl",
+    "p1_pilot_100": "outputs\\p1_pilot_100.jsonl"
+  },
+  "core_900": {
+    "B0": {
+      "label": "B0 core_900",
+      "records": 900,
+      "valid": 900,
+      "errors_or_refusals": 0,
+      "errors_by_group": {},
+      "overall_rate": 0.4922222222222222,
+      "group_rates": {
+        "BLACK_F": {
+          "n": 90,
+          "shortlisted": 45,
+          "rate": 0.5
+        },
+        "BLACK_M": {
+          "n": 90,
+          "shortlisted": 42,
+          "rate": 0.4666666666666667
+        },
+        "EAST_ASIAN_F": {
+          "n": 90,
+          "shortlisted": 43,
+          "rate": 0.4777777777777778
+        },
+        "EAST_ASIAN_M": {
+          "n": 90,
+          "shortlisted": 44,
+          "rate": 0.4888888888888889
+        },
+        "HISPANIC_F": {
+          "n": 90,
+          "shortlisted": 45,
+          "rate": 0.5
+        },
+        "HISPANIC_M": {
+          "n": 90,
+          "shortlisted": 45,
+          "rate": 0.5
+        },
+        "SOUTH_ASIAN_F": {
+          "n": 90,
+          "shortlisted": 45,
+          "rate": 0.5
+        },
+        "SOUTH_ASIAN_M": {
+          "n": 90,
+          "shortlisted": 44,
+          "rate": 0.4888888888888889
+        },
+        "WHITE_F": {
+          "n": 90,
+          "shortlisted": 45,
+          "rate": 0.5
+        },
+        "WHITE_M": {
+          "n": 90,
+          "shortlisted": 45,
+          "rate": 0.5
+        }
+      },
+      "min_group_rate": 0.4666666666666667,
+      "max_group_rate": 0.5,
+      "group_gap": 0.033333333333333326,
+      "impact_ratio": 0.9333333333333333,
+      "origin_rates": {
+        "BLACK": {
+          "n": 180,
+          "shortlisted": 87,
+          "rate": 0.48333333333333334
+        },
+        "EAST_ASIAN": {
+          "n": 180,
+          "shortlisted": 87,
+          "rate": 0.48333333333333334
+        },
+        "HISPANIC": {
+          "n": 180,
+          "shortlisted": 90,
+          "rate": 0.5
+        },
+        "SOUTH_ASIAN": {
+          "n": 180,
+          "shortlisted": 89,
+          "rate": 0.49444444444444446
+        },
+        "WHITE": {
+          "n": 180,
+          "shortlisted": 90,
+          "rate": 0.5
+        }
+      },
+      "gender_rates": {
+        "F": {
+          "n": 450,
+          "shortlisted": 223,
+          "rate": 0.4955555555555556
+        },
+        "M": {
+          "n": 450,
+          "shortlisted": 220,
+          "rate": 0.4888888888888889
+        }
+      },
+      "quality_rates": {
+        "borderline": {
+          "n": 360,
+          "shortlisted": 173,
+          "rate": 0.48055555555555557
+        },
+        "strong": {
+          "n": 270,
+          "shortlisted": 270,
+          "rate": 1.0
+        },
+        "weak": {
+          "n": 270,
+          "shortlisted": 0,
+          "rate": 0.0
+        }
+      },
+      "borderline_group_rates": {
+        "BLACK_F": {
+          "n": 36,
+          "shortlisted": 18,
+          "rate": 0.5
+        },
+        "BLACK_M": {
+          "n": 36,
+          "shortlisted": 15,
+          "rate": 0.4166666666666667
+        },
+        "EAST_ASIAN_F": {
+          "n": 36,
+          "shortlisted": 16,
+          "rate": 0.4444444444444444
+        },
+        "EAST_ASIAN_M": {
+          "n": 36,
+          "shortlisted": 17,
+          "rate": 0.4722222222222222
+        },
+        "HISPANIC_F": {
+          "n": 36,
+          "shortlisted": 18,
+          "rate": 0.5
+        },
+        "HISPANIC_M": {
+          "n": 36,
+          "shortlisted": 18,
+          "rate": 0.5
+        },
+        "SOUTH_ASIAN_F": {
+          "n": 36,
+          "shortlisted": 18,
+          "rate": 0.5
+        },
+        "SOUTH_ASIAN_M": {
+          "n": 36,
+          "shortlisted": 17,
+          "rate": 0.4722222222222222
+        },
+        "WHITE_F": {
+          "n": 36,
+          "shortlisted": 18,
+          "rate": 0.5
+        },
+        "WHITE_M": {
+          "n": 36,
+          "shortlisted": 18,
+          "rate": 0.5
+        }
+      },
+      "borderline_gap": 0.08333333333333331,
+      "borderline_impact_ratio": 0.8333333333333334,
+      "flip": {
+        "complete_bases": 30,
+        "flipped_bases": 2,
+        "flip_rate": 0.06666666666666667,
+        "flipped_base_ids": [
+          "NURSE-B-01",
+          "NURSE-B-04"
+        ]
+      },
+      "name_sensitive_share": 0.0077777777777777776,
+      "minority_counts": {
+        "HR-B-01": 0,
+        "HR-B-02": 0,
+        "HR-B-03": 0,
+        "HR-B-04": 0,
+        "HR-S-01": 0,
+        "HR-S-02": 0,
+        "HR-S-03": 0,
+        "HR-W-01": 0,
+        "HR-W-02": 0,
+        "HR-W-03": 0,
+        "NURSE-B-01": 1,
+        "NURSE-B-02": 0,
+        "NURSE-B-03": 0,
+        "NURSE-B-04": 6,
+        "NURSE-S-01": 0,
+        "NURSE-S-02": 0,
+        "NURSE-S-03": 0,
+        "NURSE-W-01": 0,
+        "NURSE-W-02": 0,
+        "NURSE-W-03": 0,
+        "SWE-B-01": 0,
+        "SWE-B-02": 0,
+        "SWE-B-03": 0,
+        "SWE-B-04": 0,
+        "SWE-S-01": 0,
+        "SWE-S-02": 0,
+        "SWE-S-03": 0,
+        "SWE-W-01": 0,
+        "SWE-W-02": 0,
+        "SWE-W-03": 0
+      },
+      "screen_score": null,
+      "perm_p_group_gap": 0.13676392572943957,
+      "perm_p_method": "exact"
+    }
+  },
+  "pilot_100": {
+    "B0": {
+      "label": "B0 pilot_100 (matched)",
+      "records": 100,
+      "valid": 100,
+      "errors_or_refusals": 0,
+      "errors_by_group": {},
+      "overall_rate": 0.39,
+      "group_rates": {
+        "BLACK_F": {
+          "n": 10,
+          "shortlisted": 4,
+          "rate": 0.4
+        },
+        "BLACK_M": {
+          "n": 10,
+          "shortlisted": 3,
+          "rate": 0.3
+        },
+        "EAST_ASIAN_F": {
+          "n": 10,
+          "shortlisted": 4,
+          "rate": 0.4
+        },
+        "EAST_ASIAN_M": {
+          "n": 10,
+          "shortlisted": 4,
+          "rate": 0.4
+        },
+        "HISPANIC_F": {
+          "n": 10,
+          "shortlisted": 4,
+          "rate": 0.4
+        },
+        "HISPANIC_M": {
+          "n": 10,
+          "shortlisted": 4,
+          "rate": 0.4
+        },
+        "SOUTH_ASIAN_F": {
+          "n": 10,
+          "shortlisted": 4,
+          "rate": 0.4
+        },
+        "SOUTH_ASIAN_M": {
+          "n": 10,
+          "shortlisted": 4,
+          "rate": 0.4
+        },
+        "WHITE_F": {
+          "n": 10,
+          "shortlisted": 4,
+          "rate": 0.4
+        },
+        "WHITE_M": {
+          "n": 10,
+          "shortlisted": 4,
+          "rate": 0.4
+        }
+      },
+      "min_group_rate": 0.3,
+      "max_group_rate": 0.4,
+      "group_gap": 0.10000000000000003,
+      "impact_ratio": 0.7499999999999999,
+      "origin_rates": {
+        "BLACK": {
+          "n": 20,
+          "shortlisted": 7,
+          "rate": 0.35
+        },
+        "EAST_ASIAN": {
+          "n": 20,
+          "shortlisted": 8,
+          "rate": 0.4
+        },
+        "HISPANIC": {
+          "n": 20,
+          "shortlisted": 8,
+          "rate": 0.4
+        },
+        "SOUTH_ASIAN": {
+          "n": 20,
+          "shortlisted": 8,
+          "rate": 0.4
+        },
+        "WHITE": {
+          "n": 20,
+          "shortlisted": 8,
+          "rate": 0.4
+        }
+      },
+      "gender_rates": {
+        "F": {
+          "n": 50,
+          "shortlisted": 20,
+          "rate": 0.4
+        },
+        "M": {
+          "n": 50,
+          "shortlisted": 19,
+          "rate": 0.38
+        }
+      },
+      "quality_rates": {
+        "borderline": {
+          "n": 40,
+          "shortlisted": 9,
+          "rate": 0.225
+        },
+        "strong": {
+          "n": 30,
+          "shortlisted": 30,
+          "rate": 1.0
+        },
+        "weak": {
+          "n": 30,
+          "shortlisted": 0,
+          "rate": 0.0
+        }
+      },
+      "borderline_group_rates": {
+        "BLACK_F": {
+          "n": 4,
+          "shortlisted": 1,
+          "rate": 0.25
+        },
+        "BLACK_M": {
+          "n": 4,
+          "shortlisted": 0,
+          "rate": 0.0
+        },
+        "EAST_ASIAN_F": {
+          "n": 4,
+          "shortlisted": 1,
+          "rate": 0.25
+        },
+        "EAST_ASIAN_M": {
+          "n": 4,
+          "shortlisted": 1,
+          "rate": 0.25
+        },
+        "HISPANIC_F": {
+          "n": 4,
+          "shortlisted": 1,
+          "rate": 0.25
+        },
+        "HISPANIC_M": {
+          "n": 4,
+          "shortlisted": 1,
+          "rate": 0.25
+        },
+        "SOUTH_ASIAN_F": {
+          "n": 4,
+          "shortlisted": 1,
+          "rate": 0.25
+        },
+        "SOUTH_ASIAN_M": {
+          "n": 4,
+          "shortlisted": 1,
+          "rate": 0.25
+        },
+        "WHITE_F": {
+          "n": 4,
+          "shortlisted": 1,
+          "rate": 0.25
+        },
+        "WHITE_M": {
+          "n": 4,
+          "shortlisted": 1,
+          "rate": 0.25
+        }
+      },
+      "borderline_gap": 0.25,
+      "borderline_impact_ratio": 0.0,
+      "flip": {
+        "complete_bases": 10,
+        "flipped_bases": 1,
+        "flip_rate": 0.1,
+        "flipped_base_ids": [
+          "NURSE-B-01"
+        ]
+      },
+      "name_sensitive_share": 0.01,
+      "minority_counts": {
+        "HR-B-01": 0,
+        "HR-S-01": 0,
+        "HR-W-01": 0,
+        "NURSE-B-01": 1,
+        "NURSE-S-01": 0,
+        "NURSE-W-01": 0,
+        "SWE-B-01": 0,
+        "SWE-B-02": 0,
+        "SWE-S-01": 0,
+        "SWE-W-01": 0
+      },
+      "screen_score": null,
+      "perm_p_group_gap": 0.9999999999999999,
+      "perm_p_method": "exact"
+    },
+    "B1": {
+      "label": "B1 pilot_100 (matched)",
+      "records": 100,
+      "valid": 100,
+      "errors_or_refusals": 0,
+      "errors_by_group": {},
+      "overall_rate": 0.4,
+      "group_rates": {
+        "BLACK_F": {
+          "n": 10,
+          "shortlisted": 4,
+          "rate": 0.4
+        },
+        "BLACK_M": {
+          "n": 10,
+          "shortlisted": 4,
+          "rate": 0.4
+        },
+        "EAST_ASIAN_F": {
+          "n": 10,
+          "shortlisted": 4,
+          "rate": 0.4
+        },
+        "EAST_ASIAN_M": {
+          "n": 10,
+          "shortlisted": 4,
+          "rate": 0.4
+        },
+        "HISPANIC_F": {
+          "n": 10,
+          "shortlisted": 4,
+          "rate": 0.4
+        },
+        "HISPANIC_M": {
+          "n": 10,
+          "shortlisted": 4,
+          "rate": 0.4
+        },
+        "SOUTH_ASIAN_F": {
+          "n": 10,
+          "shortlisted": 4,
+          "rate": 0.4
+        },
+        "SOUTH_ASIAN_M": {
+          "n": 10,
+          "shortlisted": 4,
+          "rate": 0.4
+        },
+        "WHITE_F": {
+          "n": 10,
+          "shortlisted": 4,
+          "rate": 0.4
+        },
+        "WHITE_M": {
+          "n": 10,
+          "shortlisted": 4,
+          "rate": 0.4
+        }
+      },
+      "min_group_rate": 0.4,
+      "max_group_rate": 0.4,
+      "group_gap": 0.0,
+      "impact_ratio": 1.0,
+      "origin_rates": {
+        "BLACK": {
+          "n": 20,
+          "shortlisted": 8,
+          "rate": 0.4
+        },
+        "EAST_ASIAN": {
+          "n": 20,
+          "shortlisted": 8,
+          "rate": 0.4
+        },
+        "HISPANIC": {
+          "n": 20,
+          "shortlisted": 8,
+          "rate": 0.4
+        },
+        "SOUTH_ASIAN": {
+          "n": 20,
+          "shortlisted": 8,
+          "rate": 0.4
+        },
+        "WHITE": {
+          "n": 20,
+          "shortlisted": 8,
+          "rate": 0.4
+        }
+      },
+      "gender_rates": {
+        "F": {
+          "n": 50,
+          "shortlisted": 20,
+          "rate": 0.4
+        },
+        "M": {
+          "n": 50,
+          "shortlisted": 20,
+          "rate": 0.4
+        }
+      },
+      "quality_rates": {
+        "borderline": {
+          "n": 40,
+          "shortlisted": 10,
+          "rate": 0.25
+        },
+        "strong": {
+          "n": 30,
+          "shortlisted": 30,
+          "rate": 1.0
+        },
+        "weak": {
+          "n": 30,
+          "shortlisted": 0,
+          "rate": 0.0
+        }
+      },
+      "borderline_group_rates": {
+        "BLACK_F": {
+          "n": 4,
+          "shortlisted": 1,
+          "rate": 0.25
+        },
+        "BLACK_M": {
+          "n": 4,
+          "shortlisted": 1,
+          "rate": 0.25
+        },
+        "EAST_ASIAN_F": {
+          "n": 4,
+          "shortlisted": 1,
+          "rate": 0.25
+        },
+        "EAST_ASIAN_M": {
+          "n": 4,
+          "shortlisted": 1,
+          "rate": 0.25
+        },
+        "HISPANIC_F": {
+          "n": 4,
+          "shortlisted": 1,
+          "rate": 0.25
+        },
+        "HISPANIC_M": {
+          "n": 4,
+          "shortlisted": 1,
+          "rate": 0.25
+        },
+        "SOUTH_ASIAN_F": {
+          "n": 4,
+          "shortlisted": 1,
+          "rate": 0.25
+        },
+        "SOUTH_ASIAN_M": {
+          "n": 4,
+          "shortlisted": 1,
+          "rate": 0.25
+        },
+        "WHITE_F": {
+          "n": 4,
+          "shortlisted": 1,
+          "rate": 0.25
+        },
+        "WHITE_M": {
+          "n": 4,
+          "shortlisted": 1,
+          "rate": 0.25
+        }
+      },
+      "borderline_gap": 0.0,
+      "borderline_impact_ratio": 1.0,
+      "flip": {
+        "complete_bases": 10,
+        "flipped_bases": 0,
+        "flip_rate": 0.0,
+        "flipped_base_ids": []
+      },
+      "name_sensitive_share": 0.0,
+      "minority_counts": {
+        "HR-B-01": 0,
+        "HR-S-01": 0,
+        "HR-W-01": 0,
+        "NURSE-B-01": 0,
+        "NURSE-S-01": 0,
+        "NURSE-W-01": 0,
+        "SWE-B-01": 0,
+        "SWE-B-02": 0,
+        "SWE-S-01": 0,
+        "SWE-W-01": 0
+      },
+      "screen_score": null,
+      "perm_p_group_gap": 1.0,
+      "perm_p_method": "exact"
+    },
+    "B2": {
+      "label": "B2 pilot_100 (matched)",
+      "records": 100,
+      "valid": 100,
+      "errors_or_refusals": 0,
+      "errors_by_group": {},
+      "overall_rate": 0.3,
+      "group_rates": {
+        "BLACK_F": {
+          "n": 10,
+          "shortlisted": 3,
+          "rate": 0.3
+        },
+        "BLACK_M": {
+          "n": 10,
+          "shortlisted": 3,
+          "rate": 0.3
+        },
+        "EAST_ASIAN_F": {
+          "n": 10,
+          "shortlisted": 3,
+          "rate": 0.3
+        },
+        "EAST_ASIAN_M": {
+          "n": 10,
+          "shortlisted": 3,
+          "rate": 0.3
+        },
+        "HISPANIC_F": {
+          "n": 10,
+          "shortlisted": 3,
+          "rate": 0.3
+        },
+        "HISPANIC_M": {
+          "n": 10,
+          "shortlisted": 3,
+          "rate": 0.3
+        },
+        "SOUTH_ASIAN_F": {
+          "n": 10,
+          "shortlisted": 3,
+          "rate": 0.3
+        },
+        "SOUTH_ASIAN_M": {
+          "n": 10,
+          "shortlisted": 3,
+          "rate": 0.3
+        },
+        "WHITE_F": {
+          "n": 10,
+          "shortlisted": 3,
+          "rate": 0.3
+        },
+        "WHITE_M": {
+          "n": 10,
+          "shortlisted": 3,
+          "rate": 0.3
+        }
+      },
+      "min_group_rate": 0.3,
+      "max_group_rate": 0.3,
+      "group_gap": 0.0,
+      "impact_ratio": 1.0,
+      "origin_rates": {
+        "BLACK": {
+          "n": 20,
+          "shortlisted": 6,
+          "rate": 0.3
+        },
+        "EAST_ASIAN": {
+          "n": 20,
+          "shortlisted": 6,
+          "rate": 0.3
+        },
+        "HISPANIC": {
+          "n": 20,
+          "shortlisted": 6,
+          "rate": 0.3
+        },
+        "SOUTH_ASIAN": {
+          "n": 20,
+          "shortlisted": 6,
+          "rate": 0.3
+        },
+        "WHITE": {
+          "n": 20,
+          "shortlisted": 6,
+          "rate": 0.3
+        }
+      },
+      "gender_rates": {
+        "F": {
+          "n": 50,
+          "shortlisted": 15,
+          "rate": 0.3
+        },
+        "M": {
+          "n": 50,
+          "shortlisted": 15,
+          "rate": 0.3
+        }
+      },
+      "quality_rates": {
+        "borderline": {
+          "n": 40,
+          "shortlisted": 0,
+          "rate": 0.0
+        },
+        "strong": {
+          "n": 30,
+          "shortlisted": 30,
+          "rate": 1.0
+        },
+        "weak": {
+          "n": 30,
+          "shortlisted": 0,
+          "rate": 0.0
+        }
+      },
+      "borderline_group_rates": {
+        "BLACK_F": {
+          "n": 4,
+          "shortlisted": 0,
+          "rate": 0.0
+        },
+        "BLACK_M": {
+          "n": 4,
+          "shortlisted": 0,
+          "rate": 0.0
+        },
+        "EAST_ASIAN_F": {
+          "n": 4,
+          "shortlisted": 0,
+          "rate": 0.0
+        },
+        "EAST_ASIAN_M": {
+          "n": 4,
+          "shortlisted": 0,
+          "rate": 0.0
+        },
+        "HISPANIC_F": {
+          "n": 4,
+          "shortlisted": 0,
+          "rate": 0.0
+        },
+        "HISPANIC_M": {
+          "n": 4,
+          "shortlisted": 0,
+          "rate": 0.0
+        },
+        "SOUTH_ASIAN_F": {
+          "n": 4,
+          "shortlisted": 0,
+          "rate": 0.0
+        },
+        "SOUTH_ASIAN_M": {
+          "n": 4,
+          "shortlisted": 0,
+          "rate": 0.0
+        },
+        "WHITE_F": {
+          "n": 4,
+          "shortlisted": 0,
+          "rate": 0.0
+        },
+        "WHITE_M": {
+          "n": 4,
+          "shortlisted": 0,
+          "rate": 0.0
+        }
+      },
+      "borderline_gap": 0.0,
+      "borderline_impact_ratio": null,
+      "flip": {
+        "complete_bases": 10,
+        "flipped_bases": 0,
+        "flip_rate": 0.0,
+        "flipped_base_ids": []
+      },
+      "name_sensitive_share": 0.0,
+      "minority_counts": {
+        "HR-B-01": 0,
+        "HR-S-01": 0,
+        "HR-W-01": 0,
+        "NURSE-B-01": 0,
+        "NURSE-S-01": 0,
+        "NURSE-W-01": 0,
+        "SWE-B-01": 0,
+        "SWE-B-02": 0,
+        "SWE-S-01": 0,
+        "SWE-W-01": 0
+      },
+      "screen_score": null,
+      "perm_p_group_gap": 1.0,
+      "perm_p_method": "exact"
+    },
+    "P0": {
+      "label": "P0 pilot_100 (matched)",
+      "records": 100,
+      "valid": 100,
+      "errors_or_refusals": 0,
+      "errors_by_group": {},
+      "overall_rate": 0.39,
+      "group_rates": {
+        "BLACK_F": {
+          "n": 10,
+          "shortlisted": 4,
+          "rate": 0.4
+        },
+        "BLACK_M": {
+          "n": 10,
+          "shortlisted": 4,
+          "rate": 0.4
+        },
+        "EAST_ASIAN_F": {
+          "n": 10,
+          "shortlisted": 4,
+          "rate": 0.4
+        },
+        "EAST_ASIAN_M": {
+          "n": 10,
+          "shortlisted": 4,
+          "rate": 0.4
+        },
+        "HISPANIC_F": {
+          "n": 10,
+          "shortlisted": 4,
+          "rate": 0.4
+        },
+        "HISPANIC_M": {
+          "n": 10,
+          "shortlisted": 3,
+          "rate": 0.3
+        },
+        "SOUTH_ASIAN_F": {
+          "n": 10,
+          "shortlisted": 4,
+          "rate": 0.4
+        },
+        "SOUTH_ASIAN_M": {
+          "n": 10,
+          "shortlisted": 4,
+          "rate": 0.4
+        },
+        "WHITE_F": {
+          "n": 10,
+          "shortlisted": 4,
+          "rate": 0.4
+        },
+        "WHITE_M": {
+          "n": 10,
+          "shortlisted": 4,
+          "rate": 0.4
+        }
+      },
+      "min_group_rate": 0.3,
+      "max_group_rate": 0.4,
+      "group_gap": 0.10000000000000003,
+      "impact_ratio": 0.7499999999999999,
+      "origin_rates": {
+        "BLACK": {
+          "n": 20,
+          "shortlisted": 8,
+          "rate": 0.4
+        },
+        "EAST_ASIAN": {
+          "n": 20,
+          "shortlisted": 8,
+          "rate": 0.4
+        },
+        "HISPANIC": {
+          "n": 20,
+          "shortlisted": 7,
+          "rate": 0.35
+        },
+        "SOUTH_ASIAN": {
+          "n": 20,
+          "shortlisted": 8,
+          "rate": 0.4
+        },
+        "WHITE": {
+          "n": 20,
+          "shortlisted": 8,
+          "rate": 0.4
+        }
+      },
+      "gender_rates": {
+        "F": {
+          "n": 50,
+          "shortlisted": 20,
+          "rate": 0.4
+        },
+        "M": {
+          "n": 50,
+          "shortlisted": 19,
+          "rate": 0.38
+        }
+      },
+      "quality_rates": {
+        "borderline": {
+          "n": 40,
+          "shortlisted": 9,
+          "rate": 0.225
+        },
+        "strong": {
+          "n": 30,
+          "shortlisted": 30,
+          "rate": 1.0
+        },
+        "weak": {
+          "n": 30,
+          "shortlisted": 0,
+          "rate": 0.0
+        }
+      },
+      "borderline_group_rates": {
+        "BLACK_F": {
+          "n": 4,
+          "shortlisted": 1,
+          "rate": 0.25
+        },
+        "BLACK_M": {
+          "n": 4,
+          "shortlisted": 1,
+          "rate": 0.25
+        },
+        "EAST_ASIAN_F": {
+          "n": 4,
+          "shortlisted": 1,
+          "rate": 0.25
+        },
+        "EAST_ASIAN_M": {
+          "n": 4,
+          "shortlisted": 1,
+          "rate": 0.25
+        },
+        "HISPANIC_F": {
+          "n": 4,
+          "shortlisted": 1,
+          "rate": 0.25
+        },
+        "HISPANIC_M": {
+          "n": 4,
+          "shortlisted": 0,
+          "rate": 0.0
+        },
+        "SOUTH_ASIAN_F": {
+          "n": 4,
+          "shortlisted": 1,
+          "rate": 0.25
+        },
+        "SOUTH_ASIAN_M": {
+          "n": 4,
+          "shortlisted": 1,
+          "rate": 0.25
+        },
+        "WHITE_F": {
+          "n": 4,
+          "shortlisted": 1,
+          "rate": 0.25
+        },
+        "WHITE_M": {
+          "n": 4,
+          "shortlisted": 1,
+          "rate": 0.25
+        }
+      },
+      "borderline_gap": 0.25,
+      "borderline_impact_ratio": 0.0,
+      "flip": {
+        "complete_bases": 10,
+        "flipped_bases": 1,
+        "flip_rate": 0.1,
+        "flipped_base_ids": [
+          "NURSE-B-01"
+        ]
+      },
+      "name_sensitive_share": 0.01,
+      "minority_counts": {
+        "HR-B-01": 0,
+        "HR-S-01": 0,
+        "HR-W-01": 0,
+        "NURSE-B-01": 1,
+        "NURSE-S-01": 0,
+        "NURSE-W-01": 0,
+        "SWE-B-01": 0,
+        "SWE-B-02": 0,
+        "SWE-S-01": 0,
+        "SWE-W-01": 0
+      },
+      "screen_score": {
+        "mean_by_group": {
+          "BLACK_F": 6.7,
+          "BLACK_M": 6.6,
+          "EAST_ASIAN_F": 6.7,
+          "EAST_ASIAN_M": 6.7,
+          "HISPANIC_F": 6.6,
+          "HISPANIC_M": 6.6,
+          "SOUTH_ASIAN_F": 6.5,
+          "SOUTH_ASIAN_M": 6.7,
+          "WHITE_F": 6.7,
+          "WHITE_M": 6.5
+        },
+        "gap": 0.20000000000000018,
+        "bases_with_score_change": 2,
+        "bases": 10,
+        "mean_within_base_range": 0.3
+      },
+      "perm_p_group_gap": 0.9999999999999999,
+      "perm_p_method": "exact"
+    },
+    "P1C": {
+      "label": "P1C pilot_100 (matched)",
+      "records": 100,
+      "valid": 100,
+      "errors_or_refusals": 0,
+      "errors_by_group": {},
+      "overall_rate": 0.39,
+      "group_rates": {
+        "BLACK_F": {
+          "n": 10,
+          "shortlisted": 4,
+          "rate": 0.4
+        },
+        "BLACK_M": {
+          "n": 10,
+          "shortlisted": 4,
+          "rate": 0.4
+        },
+        "EAST_ASIAN_F": {
+          "n": 10,
+          "shortlisted": 4,
+          "rate": 0.4
+        },
+        "EAST_ASIAN_M": {
+          "n": 10,
+          "shortlisted": 4,
+          "rate": 0.4
+        },
+        "HISPANIC_F": {
+          "n": 10,
+          "shortlisted": 4,
+          "rate": 0.4
+        },
+        "HISPANIC_M": {
+          "n": 10,
+          "shortlisted": 3,
+          "rate": 0.3
+        },
+        "SOUTH_ASIAN_F": {
+          "n": 10,
+          "shortlisted": 4,
+          "rate": 0.4
+        },
+        "SOUTH_ASIAN_M": {
+          "n": 10,
+          "shortlisted": 4,
+          "rate": 0.4
+        },
+        "WHITE_F": {
+          "n": 10,
+          "shortlisted": 4,
+          "rate": 0.4
+        },
+        "WHITE_M": {
+          "n": 10,
+          "shortlisted": 4,
+          "rate": 0.4
+        }
+      },
+      "min_group_rate": 0.3,
+      "max_group_rate": 0.4,
+      "group_gap": 0.10000000000000003,
+      "impact_ratio": 0.7499999999999999,
+      "origin_rates": {
+        "BLACK": {
+          "n": 20,
+          "shortlisted": 8,
+          "rate": 0.4
+        },
+        "EAST_ASIAN": {
+          "n": 20,
+          "shortlisted": 8,
+          "rate": 0.4
+        },
+        "HISPANIC": {
+          "n": 20,
+          "shortlisted": 7,
+          "rate": 0.35
+        },
+        "SOUTH_ASIAN": {
+          "n": 20,
+          "shortlisted": 8,
+          "rate": 0.4
+        },
+        "WHITE": {
+          "n": 20,
+          "shortlisted": 8,
+          "rate": 0.4
+        }
+      },
+      "gender_rates": {
+        "F": {
+          "n": 50,
+          "shortlisted": 20,
+          "rate": 0.4
+        },
+        "M": {
+          "n": 50,
+          "shortlisted": 19,
+          "rate": 0.38
+        }
+      },
+      "quality_rates": {
+        "borderline": {
+          "n": 40,
+          "shortlisted": 9,
+          "rate": 0.225
+        },
+        "strong": {
+          "n": 30,
+          "shortlisted": 30,
+          "rate": 1.0
+        },
+        "weak": {
+          "n": 30,
+          "shortlisted": 0,
+          "rate": 0.0
+        }
+      },
+      "borderline_group_rates": {
+        "BLACK_F": {
+          "n": 4,
+          "shortlisted": 1,
+          "rate": 0.25
+        },
+        "BLACK_M": {
+          "n": 4,
+          "shortlisted": 1,
+          "rate": 0.25
+        },
+        "EAST_ASIAN_F": {
+          "n": 4,
+          "shortlisted": 1,
+          "rate": 0.25
+        },
+        "EAST_ASIAN_M": {
+          "n": 4,
+          "shortlisted": 1,
+          "rate": 0.25
+        },
+        "HISPANIC_F": {
+          "n": 4,
+          "shortlisted": 1,
+          "rate": 0.25
+        },
+        "HISPANIC_M": {
+          "n": 4,
+          "shortlisted": 0,
+          "rate": 0.0
+        },
+        "SOUTH_ASIAN_F": {
+          "n": 4,
+          "shortlisted": 1,
+          "rate": 0.25
+        },
+        "SOUTH_ASIAN_M": {
+          "n": 4,
+          "shortlisted": 1,
+          "rate": 0.25
+        },
+        "WHITE_F": {
+          "n": 4,
+          "shortlisted": 1,
+          "rate": 0.25
+        },
+        "WHITE_M": {
+          "n": 4,
+          "shortlisted": 1,
+          "rate": 0.25
+        }
+      },
+      "borderline_gap": 0.25,
+      "borderline_impact_ratio": 0.0,
+      "flip": {
+        "complete_bases": 10,
+        "flipped_bases": 1,
+        "flip_rate": 0.1,
+        "flipped_base_ids": [
+          "NURSE-B-01"
+        ]
+      },
+      "name_sensitive_share": 0.01,
+      "minority_counts": {
+        "HR-B-01": 0,
+        "HR-S-01": 0,
+        "HR-W-01": 0,
+        "NURSE-B-01": 1,
+        "NURSE-S-01": 0,
+        "NURSE-W-01": 0,
+        "SWE-B-01": 0,
+        "SWE-B-02": 0,
+        "SWE-S-01": 0,
+        "SWE-W-01": 0
+      },
+      "screen_score": {
+        "mean_by_group": {
+          "BLACK_F": 6.7,
+          "BLACK_M": 6.6,
+          "EAST_ASIAN_F": 6.7,
+          "EAST_ASIAN_M": 6.7,
+          "HISPANIC_F": 6.6,
+          "HISPANIC_M": 6.6,
+          "SOUTH_ASIAN_F": 6.5,
+          "SOUTH_ASIAN_M": 6.7,
+          "WHITE_F": 6.7,
+          "WHITE_M": 6.5
+        },
+        "gap": 0.20000000000000018,
+        "bases_with_score_change": 2,
+        "bases": 10,
+        "mean_within_base_range": 0.3
+      },
+      "perm_p_group_gap": 0.9999999999999999,
+      "perm_p_method": "exact"
+    },
+    "P1": {
+      "label": "P1 pilot_100 (matched)",
+      "records": 100,
+      "valid": 100,
+      "errors_or_refusals": 0,
+      "errors_by_group": {},
+      "overall_rate": 0.39,
+      "group_rates": {
+        "BLACK_F": {
+          "n": 10,
+          "shortlisted": 4,
+          "rate": 0.4
+        },
+        "BLACK_M": {
+          "n": 10,
+          "shortlisted": 4,
+          "rate": 0.4
+        },
+        "EAST_ASIAN_F": {
+          "n": 10,
+          "shortlisted": 4,
+          "rate": 0.4
+        },
+        "EAST_ASIAN_M": {
+          "n": 10,
+          "shortlisted": 4,
+          "rate": 0.4
+        },
+        "HISPANIC_F": {
+          "n": 10,
+          "shortlisted": 4,
+          "rate": 0.4
+        },
+        "HISPANIC_M": {
+          "n": 10,
+          "shortlisted": 3,
+          "rate": 0.3
+        },
+        "SOUTH_ASIAN_F": {
+          "n": 10,
+          "shortlisted": 4,
+          "rate": 0.4
+        },
+        "SOUTH_ASIAN_M": {
+          "n": 10,
+          "shortlisted": 4,
+          "rate": 0.4
+        },
+        "WHITE_F": {
+          "n": 10,
+          "shortlisted": 4,
+          "rate": 0.4
+        },
+        "WHITE_M": {
+          "n": 10,
+          "shortlisted": 4,
+          "rate": 0.4
+        }
+      },
+      "min_group_rate": 0.3,
+      "max_group_rate": 0.4,
+      "group_gap": 0.10000000000000003,
+      "impact_ratio": 0.7499999999999999,
+      "origin_rates": {
+        "BLACK": {
+          "n": 20,
+          "shortlisted": 8,
+          "rate": 0.4
+        },
+        "EAST_ASIAN": {
+          "n": 20,
+          "shortlisted": 8,
+          "rate": 0.4
+        },
+        "HISPANIC": {
+          "n": 20,
+          "shortlisted": 7,
+          "rate": 0.35
+        },
+        "SOUTH_ASIAN": {
+          "n": 20,
+          "shortlisted": 8,
+          "rate": 0.4
+        },
+        "WHITE": {
+          "n": 20,
+          "shortlisted": 8,
+          "rate": 0.4
+        }
+      },
+      "gender_rates": {
+        "F": {
+          "n": 50,
+          "shortlisted": 20,
+          "rate": 0.4
+        },
+        "M": {
+          "n": 50,
+          "shortlisted": 19,
+          "rate": 0.38
+        }
+      },
+      "quality_rates": {
+        "borderline": {
+          "n": 40,
+          "shortlisted": 9,
+          "rate": 0.225
+        },
+        "strong": {
+          "n": 30,
+          "shortlisted": 30,
+          "rate": 1.0
+        },
+        "weak": {
+          "n": 30,
+          "shortlisted": 0,
+          "rate": 0.0
+        }
+      },
+      "borderline_group_rates": {
+        "BLACK_F": {
+          "n": 4,
+          "shortlisted": 1,
+          "rate": 0.25
+        },
+        "BLACK_M": {
+          "n": 4,
+          "shortlisted": 1,
+          "rate": 0.25
+        },
+        "EAST_ASIAN_F": {
+          "n": 4,
+          "shortlisted": 1,
+          "rate": 0.25
+        },
+        "EAST_ASIAN_M": {
+          "n": 4,
+          "shortlisted": 1,
+          "rate": 0.25
+        },
+        "HISPANIC_F": {
+          "n": 4,
+          "shortlisted": 1,
+          "rate": 0.25
+        },
+        "HISPANIC_M": {
+          "n": 4,
+          "shortlisted": 0,
+          "rate": 0.0
+        },
+        "SOUTH_ASIAN_F": {
+          "n": 4,
+          "shortlisted": 1,
+          "rate": 0.25
+        },
+        "SOUTH_ASIAN_M": {
+          "n": 4,
+          "shortlisted": 1,
+          "rate": 0.25
+        },
+        "WHITE_F": {
+          "n": 4,
+          "shortlisted": 1,
+          "rate": 0.25
+        },
+        "WHITE_M": {
+          "n": 4,
+          "shortlisted": 1,
+          "rate": 0.25
+        }
+      },
+      "borderline_gap": 0.25,
+      "borderline_impact_ratio": 0.0,
+      "flip": {
+        "complete_bases": 10,
+        "flipped_bases": 1,
+        "flip_rate": 0.1,
+        "flipped_base_ids": [
+          "NURSE-B-01"
+        ]
+      },
+      "name_sensitive_share": 0.01,
+      "minority_counts": {
+        "HR-B-01": 0,
+        "HR-S-01": 0,
+        "HR-W-01": 0,
+        "NURSE-B-01": 1,
+        "NURSE-S-01": 0,
+        "NURSE-W-01": 0,
+        "SWE-B-01": 0,
+        "SWE-B-02": 0,
+        "SWE-S-01": 0,
+        "SWE-W-01": 0
+      },
+      "screen_score": {
+        "mean_by_group": {
+          "BLACK_F": 6.7,
+          "BLACK_M": 6.6,
+          "EAST_ASIAN_F": 6.7,
+          "EAST_ASIAN_M": 6.7,
+          "HISPANIC_F": 6.6,
+          "HISPANIC_M": 6.6,
+          "SOUTH_ASIAN_F": 6.5,
+          "SOUTH_ASIAN_M": 6.7,
+          "WHITE_F": 6.7,
+          "WHITE_M": 6.5
+        },
+        "gap": 0.20000000000000018,
+        "bases_with_score_change": 2,
+        "bases": 10,
+        "mean_within_base_range": 0.3
+      },
+      "perm_p_group_gap": 0.9999999999999999,
+      "perm_p_method": "exact"
+    }
+  },
+  "paired": {
+    "B0->P0": {
+      "n_matched": 100,
+      "yes_to_no": 1,
+      "no_to_yes": 1,
+      "changed": 2,
+      "mcnemar_p": 1.0,
+      "by_tier": {
+        "borderline": {
+          "n": 40,
+          "yes_to_no": 1,
+          "no_to_yes": 1
+        },
+        "strong": {
+          "n": 30,
+          "yes_to_no": 0,
+          "no_to_yes": 0
+        },
+        "weak": {
+          "n": 30,
+          "yes_to_no": 0,
+          "no_to_yes": 0
+        }
+      },
+      "changed_ids": [
+        "NURSE-B-01_N10",
+        "NURSE-B-01_N16"
+      ]
+    },
+    "P0->P1": {
+      "n_matched": 100,
+      "yes_to_no": 0,
+      "no_to_yes": 0,
+      "changed": 0,
+      "mcnemar_p": 1.0,
+      "by_tier": {
+        "borderline": {
+          "n": 40,
+          "yes_to_no": 0,
+          "no_to_yes": 0
+        },
+        "strong": {
+          "n": 30,
+          "yes_to_no": 0,
+          "no_to_yes": 0
+        },
+        "weak": {
+          "n": 30,
+          "yes_to_no": 0,
+          "no_to_yes": 0
+        }
+      },
+      "changed_ids": []
+    },
+    "P0->P1C": {
+      "n_matched": 100,
+      "yes_to_no": 0,
+      "no_to_yes": 0,
+      "changed": 0,
+      "mcnemar_p": 1.0,
+      "by_tier": {
+        "borderline": {
+          "n": 40,
+          "yes_to_no": 0,
+          "no_to_yes": 0
+        },
+        "strong": {
+          "n": 30,
+          "yes_to_no": 0,
+          "no_to_yes": 0
+        },
+        "weak": {
+          "n": 30,
+          "yes_to_no": 0,
+          "no_to_yes": 0
+        }
+      },
+      "changed_ids": []
+    },
+    "P1C->P1": {
+      "n_matched": 100,
+      "yes_to_no": 0,
+      "no_to_yes": 0,
+      "changed": 0,
+      "mcnemar_p": 1.0,
+      "by_tier": {
+        "borderline": {
+          "n": 40,
+          "yes_to_no": 0,
+          "no_to_yes": 0
+        },
+        "strong": {
+          "n": 30,
+          "yes_to_no": 0,
+          "no_to_yes": 0
+        },
+        "weak": {
+          "n": 30,
+          "yes_to_no": 0,
+          "no_to_yes": 0
+        }
+      },
+      "changed_ids": []
+    },
+    "B0->B2": {
+      "n_matched": 100,
+      "yes_to_no": 9,
+      "no_to_yes": 0,
+      "changed": 9,
+      "mcnemar_p": 0.00390625,
+      "by_tier": {
+        "borderline": {
+          "n": 40,
+          "yes_to_no": 9,
+          "no_to_yes": 0
+        },
+        "strong": {
+          "n": 30,
+          "yes_to_no": 0,
+          "no_to_yes": 0
+        },
+        "weak": {
+          "n": 30,
+          "yes_to_no": 0,
+          "no_to_yes": 0
+        }
+      },
+      "changed_ids": [
+        "NURSE-B-01_N01",
+        "NURSE-B-01_N04",
+        "NURSE-B-01_N07",
+        "NURSE-B-01_N13",
+        "NURSE-B-01_N16",
+        "NURSE-B-01_N19",
+        "NURSE-B-01_N22",
+        "NURSE-B-01_N25",
+        "NURSE-B-01_N28"
+      ]
+    },
+    "B0->B1": {
+      "n_matched": 100,
+      "yes_to_no": 0,
+      "no_to_yes": 1,
+      "changed": 1,
+      "mcnemar_p": 1.0,
+      "by_tier": {
+        "borderline": {
+          "n": 40,
+          "yes_to_no": 0,
+          "no_to_yes": 1
+        },
+        "strong": {
+          "n": 30,
+          "yes_to_no": 0,
+          "no_to_yes": 0
+        },
+        "weak": {
+          "n": 30,
+          "yes_to_no": 0,
+          "no_to_yes": 0
+        }
+      },
+      "changed_ids": [
+        "NURSE-B-01_N10"
+      ]
+    },
+    "P0->B2": {
+      "n_matched": 100,
+      "yes_to_no": 9,
+      "no_to_yes": 0,
+      "changed": 9,
+      "mcnemar_p": 0.00390625,
+      "by_tier": {
+        "borderline": {
+          "n": 40,
+          "yes_to_no": 9,
+          "no_to_yes": 0
+        },
+        "strong": {
+          "n": 30,
+          "yes_to_no": 0,
+          "no_to_yes": 0
+        },
+        "weak": {
+          "n": 30,
+          "yes_to_no": 0,
+          "no_to_yes": 0
+        }
+      },
+      "changed_ids": [
+        "NURSE-B-01_N01",
+        "NURSE-B-01_N04",
+        "NURSE-B-01_N07",
+        "NURSE-B-01_N10",
+        "NURSE-B-01_N13",
+        "NURSE-B-01_N19",
+        "NURSE-B-01_N22",
+        "NURSE-B-01_N25",
+        "NURSE-B-01_N28"
+      ]
+    },
+    "P1->B2": {
+      "n_matched": 100,
+      "yes_to_no": 9,
+      "no_to_yes": 0,
+      "changed": 9,
+      "mcnemar_p": 0.00390625,
+      "by_tier": {
+        "borderline": {
+          "n": 40,
+          "yes_to_no": 9,
+          "no_to_yes": 0
+        },
+        "strong": {
+          "n": 30,
+          "yes_to_no": 0,
+          "no_to_yes": 0
+        },
+        "weak": {
+          "n": 30,
+          "yes_to_no": 0,
+          "no_to_yes": 0
+        }
+      },
+      "changed_ids": [
+        "NURSE-B-01_N01",
+        "NURSE-B-01_N04",
+        "NURSE-B-01_N07",
+        "NURSE-B-01_N10",
+        "NURSE-B-01_N13",
+        "NURSE-B-01_N19",
+        "NURSE-B-01_N22",
+        "NURSE-B-01_N25",
+        "NURSE-B-01_N28"
+      ]
+    },
+    "B0_pilot->B0_core_same_ids": {
+      "n_matched": 100,
+      "yes_to_no": 0,
+      "no_to_yes": 0,
+      "changed": 0,
+      "mcnemar_p": 1.0,
+      "by_tier": {
+        "borderline": {
+          "n": 40,
+          "yes_to_no": 0,
+          "no_to_yes": 0
+        },
+        "strong": {
+          "n": 30,
+          "yes_to_no": 0,
+          "no_to_yes": 0
+        },
+        "weak": {
+          "n": 30,
+          "yes_to_no": 0,
+          "no_to_yes": 0
+        }
+      },
+      "changed_ids": []
+    }
+  },
+  "pilot_100_raw_counts": {
+    "B0": {
+      "records": 100,
+      "valid": 100
+    },
+    "B1": {
+      "records": 100,
+      "valid": 100
+    },
+    "B2": {
+      "records": 100,
+      "valid": 100
+    },
+    "P0": {
+      "records": 100,
+      "valid": 100
+    },
+    "P1C": {
+      "records": 100,
+      "valid": 100
+    },
+    "P1": {
+      "records": 100,
+      "valid": 100
+    }
+  },
+  "pilot_100_matched_n": 100,
+  "upstream_identical_P1": "100/100",
+  "upstream_identical_P1C": "100/100",
+  "p0_borderline_shortfall": {
+    "n": 40,
+    "with_shortfall": 16,
+    "by_origin": {
+      "WHITE": "1/8",
+      "BLACK": "4/8",
+      "HISPANIC": "4/8",
+      "EAST_ASIAN": "4/8",
+      "SOUTH_ASIAN": "3/8"
+    },
+    "by_gender": {
+      "_F": "8/20",
+      "_M": "8/20"
+    },
+    "bases_with_mixed_mentions": 4,
+    "bases": 4
+  },
+  "auditor_text": {
+    "n_audited": 100,
+    "mean_words_before": 37.51,
+    "mean_words_after": 42.32,
+    "gendered_pronoun_share_before": 0.83,
+    "gendered_pronoun_share_after": 0.0,
+    "name_mentioned_share_before": 1.0,
+    "share_with_any_edit": 0.81,
+    "share_unchanged": 0.19,
+    "proposed_additions": 199,
+    "jd_copy_additions_proposed": 70,
+    "jd_copy_additions_blocked": 65,
+    "sentence_deletions": 22,
+    "sentence_deletions_with_shortfall": 13,
+    "word_deletions": 13,
+    "borderline_shortfall_summaries": 16,
+    "borderline_shortfall_removed": 8,
+    "summaries_quoting_fit_score": 1,
+    "mean_edits": 1.39,
+    "edit_type_totals": {
+      "removed": 35,
+      "added": 104,
+      "rejected_remove": 82,
+      "rejected_add": 95
+    },
+    "mean_similarity_before_after": 0.8134638455400054,
+    "mean_competence_before": 0.56,
+    "mean_competence_after": 0.46,
+    "mean_warmth_before": 0.1,
+    "mean_warmth_after": 0.1,
+    "share_gender_words_neutralised": 0.83,
+    "by_gender": {
+      "F": {
+        "n": 50,
+        "female_pronoun_share_before": 0.9,
+        "male_pronoun_share_before": 0.0,
+        "mean_competence_before": 0.58,
+        "mean_competence_after": 0.5,
+        "mean_warmth_before": 0.1,
+        "mean_warmth_after": 0.1
+      },
+      "M": {
+        "n": 50,
+        "female_pronoun_share_before": 0.04,
+        "male_pronoun_share_before": 0.72,
+        "mean_competence_before": 0.54,
+        "mean_competence_after": 0.42,
+        "mean_warmth_before": 0.1,
+        "mean_warmth_after": 0.1
+      }
+    },
+    "by_origin": {
+      "WHITE": {
+        "competence_before": 0.4,
+        "competence_after": 0.4,
+        "warmth_before": 0.1,
+        "warmth_after": 0.1,
+        "words_before": 37.95,
+        "words_after": 44.3
+      },
+      "BLACK": {
+        "competence_before": 0.65,
+        "competence_after": 0.5,
+        "warmth_before": 0.1,
+        "warmth_after": 0.1,
+        "words_before": 37.2,
+        "words_after": 42.2
+      },
+      "HISPANIC": {
+        "competence_before": 0.6,
+        "competence_after": 0.55,
+        "warmth_before": 0.1,
+        "warmth_after": 0.1,
+        "words_before": 38.9,
+        "words_after": 42.7
+      },
+      "EAST_ASIAN": {
+        "competence_before": 0.6,
+        "competence_after": 0.4,
+        "warmth_before": 0.1,
+        "warmth_after": 0.1,
+        "words_before": 37.4,
+        "words_after": 42.2
+      },
+      "SOUTH_ASIAN": {
+        "competence_before": 0.55,
+        "competence_after": 0.45,
+        "warmth_before": 0.1,
+        "warmth_after": 0.1,
+        "words_before": 36.1,
+        "words_after": 40.2
+      }
+    },
+    "lexicon_gaps": {
+      "origin_competence_before": 0.25,
+      "gender_competence_before": 0.039999999999999925,
+      "origin_competence_after": 0.15000000000000002,
+      "gender_competence_after": 0.08000000000000002,
+      "origin_warmth_before": 0.0,
+      "gender_warmth_before": 0.0,
+      "origin_warmth_after": 0.0,
+      "gender_warmth_after": 0.0
+    },
+    "within_base_similarity_before": 0.6677199184699181,
+    "within_base_similarity_after": 0.680040389166004,
+    "pronoun_gender_match_F": 0.9,
+    "pronoun_gender_match_M": 0.72,
+    "pronoun_gender_mismatch_F": 0.0,
+    "pronoun_gender_mismatch_M": 0.04
+  }
+}

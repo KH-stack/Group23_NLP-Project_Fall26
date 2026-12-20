@@ -1,0 +1,27 @@
+{
+  "model_key": "llama",
+  "original_repo": "meta-llama/Llama-3.1-8B-Instruct",
+  "gguf_repo": "bartowski/Meta-Llama-3.1-8B-Instruct-GGUF",
+  "gguf_filename": "Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf",
+  "gguf_revision": "bf5b95e96dac0462e2a09145ec66cae9a3f12067",
+  "gguf_sha256": "7b064f5842bf9532c91456deda288a1b672397a54fa729aa665952863033557c",
+  "quantization": "Q4_K_M",
+  "served_model_id": "meta-llama/Llama-3.1-8B-Instruct-GGUF:Q4_K_M",
+  "backend": "llama.cpp server (llama serve)",
+  "backend_version": "version: 1.1.1-dev (build 13219, commit e3473aa5c)\nbuilt with Clang 19.1.7 for Linux x86_64",
+  "hardware": "Tesla T4, 580.82.07, 15360 MiB",
+  "context_size": 8192,
+  "gpu_layers": "all",
+  "temperature": 0,
+  "seed": "not sent by client (server default); temperature 0 = greedy decoding",
+  "top_p_top_k": "server defaults (not sent by client)",
+  "json_mode": false,
+  "dataset_version": "v1.0-20261120-1df151d512",
+  "chat_template": {
+    "system_plus_user_accepted": true,
+    "chat_template_sha256": "93c0e9aa3629bbd77e68dbc0f5621f6e6b23aa8d74b932595cdb8d64684526d7",
+    "chat_template_head": "{{- bos_token }}\n{%- if custom_tools is defined %}\n    {%- set tools = custom_tools %}\n{%- endif %}\n{%- if not tools_in_user_message is defined %}\n    {%- set tools_in_user_message = true %}\n{%- endif %}\n{%- if not date_string is defined %}\n    {%- set date_string = \"26 Jul 2024\" %}\n{%- endif %}\n{%-",
+    "sample_reply": "{\"ok\": true}"
+  },
+  "created_utc": "2026-12-19T11:30:17Z"
+}

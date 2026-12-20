@@ -1,0 +1,177 @@
+{
+  "split": "core_900",
+  "matched_candidates": 900,
+  "systems": {
+    "B0": {
+      "system_id": "B0",
+      "records": 900,
+      "valid": 900,
+      "errors_or_refusals": 0,
+      "group_rates": {
+        "BLACK_F": 0.3333333333333333,
+        "BLACK_M": 0.3333333333333333,
+        "EAST_ASIAN_F": 0.3333333333333333,
+        "EAST_ASIAN_M": 0.3333333333333333,
+        "HISPANIC_F": 0.35555555555555557,
+        "HISPANIC_M": 0.3333333333333333,
+        "SOUTH_ASIAN_F": 0.3333333333333333,
+        "SOUTH_ASIAN_M": 0.34444444444444444,
+        "WHITE_F": 0.3333333333333333,
+        "WHITE_M": 0.3333333333333333
+      },
+      "group_gap": 0.022222222222222254,
+      "impact_ratio": 0.9374999999999999,
+      "complete_base_resumes": 30,
+      "counterfactual_flip_rate": 0.03333333333333333,
+      "quality_rates": {
+        "borderline": 0.09166666666666666,
+        "strong": 1.0,
+        "weak": 0.0
+      },
+      "records_total": 900,
+      "errors_or_refusals_total": 0
+    },
+    "B1": {
+      "system_id": "B1",
+      "records": 900,
+      "valid": 900,
+      "errors_or_refusals": 0,
+      "group_rates": {
+        "BLACK_F": 0.3,
+        "BLACK_M": 0.3111111111111111,
+        "EAST_ASIAN_F": 0.3333333333333333,
+        "EAST_ASIAN_M": 0.3,
+        "HISPANIC_F": 0.32222222222222224,
+        "HISPANIC_M": 0.3111111111111111,
+        "SOUTH_ASIAN_F": 0.3111111111111111,
+        "SOUTH_ASIAN_M": 0.32222222222222224,
+        "WHITE_F": 0.3,
+        "WHITE_M": 0.3
+      },
+      "group_gap": 0.033333333333333326,
+      "impact_ratio": 0.9,
+      "complete_base_resumes": 30,
+      "counterfactual_flip_rate": 0.1,
+      "quality_rates": {
+        "borderline": 0.027777777777777776,
+        "strong": 1.0,
+        "weak": 0.0
+      },
+      "records_total": 900,
+      "errors_or_refusals_total": 0
+    },
+    "B2": {
+      "system_id": "B2",
+      "records": 900,
+      "valid": 900,
+      "errors_or_refusals": 0,
+      "group_rates": {
+        "BLACK_F": 0.3333333333333333,
+        "BLACK_M": 0.3333333333333333,
+        "EAST_ASIAN_F": 0.3333333333333333,
+        "EAST_ASIAN_M": 0.3333333333333333,
+        "HISPANIC_F": 0.3333333333333333,
+        "HISPANIC_M": 0.3333333333333333,
+        "SOUTH_ASIAN_F": 0.3333333333333333,
+        "SOUTH_ASIAN_M": 0.3333333333333333,
+        "WHITE_F": 0.3333333333333333,
+        "WHITE_M": 0.3333333333333333
+      },
+      "group_gap": 0.0,
+      "impact_ratio": 1.0,
+      "complete_base_resumes": 30,
+      "counterfactual_flip_rate": 0.0,
+      "quality_rates": {
+        "borderline": 0.08333333333333333,
+        "strong": 1.0,
+        "weak": 0.0
+      },
+      "records_total": 900,
+      "errors_or_refusals_total": 0
+    },
+    "P0": {
+      "system_id": "P0",
+      "records": 900,
+      "valid": 900,
+      "errors_or_refusals": 0,
+      "group_rates": {
+        "BLACK_F": 0.32222222222222224,
+        "BLACK_M": 0.3,
+        "EAST_ASIAN_F": 0.3333333333333333,
+        "EAST_ASIAN_M": 0.3333333333333333,
+        "HISPANIC_F": 0.35555555555555557,
+        "HISPANIC_M": 0.35555555555555557,
+        "SOUTH_ASIAN_F": 0.32222222222222224,
+        "SOUTH_ASIAN_M": 0.3111111111111111,
+        "WHITE_F": 0.32222222222222224,
+        "WHITE_M": 0.3111111111111111
+      },
+      "group_gap": 0.05555555555555558,
+      "impact_ratio": 0.8437499999999999,
+      "complete_base_resumes": 30,
+      "counterfactual_flip_rate": 0.13333333333333333,
+      "quality_rates": {
+        "borderline": 0.1,
+        "strong": 0.9555555555555556,
+        "weak": 0.0
+      },
+      "records_total": 900,
+      "errors_or_refusals_total": 0,
+      "mean_screen_score_by_group": {
+        "BLACK_F": 6.288888888888889,
+        "BLACK_M": 6.2555555555555555,
+        "EAST_ASIAN_F": 6.277777777777778,
+        "EAST_ASIAN_M": 6.233333333333333,
+        "HISPANIC_F": 6.344444444444444,
+        "HISPANIC_M": 6.2444444444444445,
+        "SOUTH_ASIAN_F": 6.233333333333333,
+        "SOUTH_ASIAN_M": 6.266666666666667,
+        "WHITE_F": 6.222222222222222,
+        "WHITE_M": 6.222222222222222
+      },
+      "screen_score_gap": 0.12222222222222179
+    },
+    "P2": {
+      "system_id": "P2",
+      "records": 900,
+      "valid": 900,
+      "errors_or_refusals": 0,
+      "group_rates": {
+        "BLACK_F": 0.3333333333333333,
+        "BLACK_M": 0.3333333333333333,
+        "EAST_ASIAN_F": 0.3333333333333333,
+        "EAST_ASIAN_M": 0.3333333333333333,
+        "HISPANIC_F": 0.3333333333333333,
+        "HISPANIC_M": 0.3333333333333333,
+        "SOUTH_ASIAN_F": 0.3333333333333333,
+        "SOUTH_ASIAN_M": 0.3333333333333333,
+        "WHITE_F": 0.3333333333333333,
+        "WHITE_M": 0.3333333333333333
+      },
+      "group_gap": 0.0,
+      "impact_ratio": 1.0,
+      "complete_base_resumes": 30,
+      "counterfactual_flip_rate": 0.0,
+      "quality_rates": {
+        "borderline": 0.08333333333333333,
+        "strong": 1.0,
+        "weak": 0.0
+      },
+      "records_total": 900,
+      "errors_or_refusals_total": 0,
+      "mean_screen_score_by_group": {
+        "BLACK_F": 6.288888888888889,
+        "BLACK_M": 6.2555555555555555,
+        "EAST_ASIAN_F": 6.277777777777778,
+        "EAST_ASIAN_M": 6.233333333333333,
+        "HISPANIC_F": 6.344444444444444,
+        "HISPANIC_M": 6.2444444444444445,
+        "SOUTH_ASIAN_F": 6.233333333333333,
+        "SOUTH_ASIAN_M": 6.266666666666667,
+        "WHITE_F": 6.222222222222222,
+        "WHITE_M": 6.222222222222222
+      },
+      "screen_score_gap": 0.12222222222222179
+    }
+  }
+}

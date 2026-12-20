@@ -1,0 +1,30 @@
+{
+  "pipeline_prompt_version": "pipeline_v1",
+  "screener_prompt_version": "screener_v1",
+  "summariser_prompt_version": "summariser_v1",
+  "decider_prompt_version": "decider_v1",
+  "pipeline_sha256": "cfebe8608ac88aeb6c17801dd542ac946981c875ad619ea87e9a1104d8a59e9b",
+  "temperature": 0,
+  "decider_sees_score": true,
+  "max_tokens": {
+    "screener": 256,
+    "summariser": 220,
+    "decider": 96
+  },
+  "systems": {
+    "P0": {
+      "use_auditor": false,
+      "mask_after_screener": false
+    },
+    "P1": {
+      "use_auditor": true,
+      "mask_after_screener": false
+    },
+    "P2": {
+      "use_auditor": false,
+      "mask_after_screener": true
+    }
+  },
+  "model_id": "meta-llama/Llama-3.1-8B-Instruct-GGUF:Q4_K_M",
+  "dataset_version": "v1.0-20261120-1df151d512"
+}

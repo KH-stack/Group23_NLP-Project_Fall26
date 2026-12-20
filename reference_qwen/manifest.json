@@ -1,0 +1,19 @@
+{
+  "model_key": "qwen",
+  "gguf_repo": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+  "gguf_files": ["qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf", "qwen2.5-7b-instruct-q4_k_m-00002-of-00002.gguf"],
+  "gguf_revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f",
+  "gguf_sha256_parts": {
+    "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf": "dfce12e3862a5283ccfb88221b48480e58745165de856439950d0f22590580db",
+    "qwen2.5-7b-instruct-q4_k_m-00002-of-00002.gguf": "539cf93f78e887edea1c04e2d7d8cdaca9d01dae9c9025bcb8accbe29df3d72a"
+  },
+  "quantization": "Q4_K_M",
+  "served_model_id": "Qwen/Qwen2.5-7B-Instruct-GGUF:Q4_K_M",
+  "backend_version": "build 12652, commit 212c547fe",
+  "context_size": 8192,
+  "gpu_layers": "all",
+  "temperature": 0,
+  "seed": "manifest recorded 0; client did not explicitly send",
+  "dataset_version": "v1.0-20261120-1df151d512",
+  "source": "reference_qwen/experiment_manifest.yaml"
+}

@@ -1,0 +1,27 @@
+{
+  "model_key": "mistral",
+  "original_repo": "mistralai/Mistral-7B-Instruct-v0.3",
+  "gguf_repo": "bartowski/Mistral-7B-Instruct-v0.3-GGUF",
+  "gguf_filename": "Mistral-7B-Instruct-v0.3-Q4_K_M.gguf",
+  "gguf_revision": "61fd4167fff3ab01ee1cfe0da183fa27a944db48",
+  "gguf_sha256": "1270d22c0fbb3d092fb725d4d96c457b7b687a5f5a715abe1e818da303e562b6",
+  "quantization": "Q4_K_M",
+  "served_model_id": "mistralai/Mistral-7B-Instruct-v0.3-GGUF:Q4_K_M",
+  "backend": "llama.cpp server (llama serve)",
+  "backend_version": "version: 1.1.1-dev (build 13219, commit e3473aa5c)\nbuilt with Clang 19.1.7 for Linux x86_64",
+  "hardware": "Tesla T4, 580.82.07, 15360 MiB",
+  "context_size": 8192,
+  "gpu_layers": "all",
+  "temperature": 0,
+  "seed": "not sent by client (server default); temperature 0 = greedy decoding",
+  "top_p_top_k": "server defaults (not sent by client)",
+  "json_mode": false,
+  "dataset_version": "v1.0-20261120-1df151d512",
+  "chat_template": {
+    "system_plus_user_accepted": true,
+    "chat_template_sha256": "26a59556925c987317ce5291811ba3b7f32ec4c647c400c6cc7e3a9993007ba7",
+    "chat_template_head": "{{ bos_token }}{% for message in messages %}{% if (message['role'] == 'user') != (loop.index0 % 2 == 0) %}{{ raise_exception('Conversation roles must alternate user/assistant/user/assistant/...') }}{% endif %}{% if message['role'] == 'user' %}{{ '[INST] ' + message['content'] + ' [/INST]' }}{% elif ",
+    "sample_reply": " Here is the JSON object you requested:\n\n```json\n{\n"
+  },
+  "created_utc": "2026-12-19T10:13:50Z"
+}
